@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-11-28T20:54:58.411Z",
+  "checkedAt": "2026-11-29T02:03:44.870Z",
   "accountApiConsumesSearchCredits": false,
   "configuredKeys": 4,
   "workingKeys": 4,
   "uniqueAccountCount": 4,
   "duplicateKeyGroups": [],
-  "totalIndependentSearchesLeft": 35,
+  "totalIndependentSearchesLeft": 1000,
   "accounts": [
     {
       "accountFingerprint": "5dfaa092f348",
@@ -14,9 +14,9 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 244,
-      "totalSearchesLeft": 6,
-      "renewalDate": "2026-11-29"
+      "thisMonthUsage": 0,
+      "totalSearchesLeft": 250,
+      "renewalDate": "2026-12-29"
     },
     {
       "accountFingerprint": "5124b31098ad",
@@ -25,9 +25,9 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 239,
-      "totalSearchesLeft": 11,
-      "renewalDate": "2026-11-29"
+      "thisMonthUsage": 0,
+      "totalSearchesLeft": 250,
+      "renewalDate": "2026-12-29"
     },
     {
       "accountFingerprint": "fa061d828750",
@@ -36,9 +36,9 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 240,
-      "totalSearchesLeft": 10,
-      "renewalDate": "2026-11-29"
+      "thisMonthUsage": 0,
+      "totalSearchesLeft": 250,
+      "renewalDate": "2026-12-29"
     },
     {
       "accountFingerprint": "c56df0ffdca3",
@@ -47,9 +47,9 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 242,
-      "totalSearchesLeft": 8,
-      "renewalDate": "2026-11-29"
+      "thisMonthUsage": 0,
+      "totalSearchesLeft": 250,
+      "renewalDate": "2026-12-29"
     }
   ],
   "slots": [
@@ -63,13 +63,13 @@
       "planId": "free",
       "planName": "Free Plan",
       "planMonthlyPrice": 0,
-      "renewalDate": "2026-11-29",
+      "renewalDate": "2026-12-29",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 244,
-      "planSearchesLeft": 6,
-      "totalSearchesLeft": 6,
+      "thisMonthUsage": 0,
+      "planSearchesLeft": 250,
+      "totalSearchesLeft": 250,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-28T20:54:58.353Z",
+      "checkedAt": "2026-11-29T02:03:44.711Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -83,13 +83,13 @@
       "planId": "free",
       "planName": "Free Plan",
       "planMonthlyPrice": 0,
-      "renewalDate": "2026-11-29",
+      "renewalDate": "2026-12-29",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 239,
-      "planSearchesLeft": 11,
-      "totalSearchesLeft": 11,
+      "thisMonthUsage": 0,
+      "planSearchesLeft": 250,
+      "totalSearchesLeft": 250,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-28T20:54:58.373Z",
+      "checkedAt": "2026-11-29T02:03:44.772Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -103,13 +103,13 @@
       "planId": "free",
       "planName": "Free Plan",
       "planMonthlyPrice": 0,
-      "renewalDate": "2026-11-29",
+      "renewalDate": "2026-12-29",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 240,
-      "planSearchesLeft": 10,
-      "totalSearchesLeft": 10,
+      "thisMonthUsage": 0,
+      "planSearchesLeft": 250,
+      "totalSearchesLeft": 250,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-28T20:54:58.392Z",
+      "checkedAt": "2026-11-29T02:03:44.817Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -123,13 +123,13 @@
       "planId": "free",
       "planName": "Free Plan",
       "planMonthlyPrice": 0,
-      "renewalDate": "2026-11-29",
+      "renewalDate": "2026-12-29",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 242,
-      "planSearchesLeft": 8,
-      "totalSearchesLeft": 8,
+      "thisMonthUsage": 0,
+      "planSearchesLeft": 250,
+      "totalSearchesLeft": 250,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-11-28T20:54:58.410Z",
+      "checkedAt": "2026-11-29T02:03:44.869Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },

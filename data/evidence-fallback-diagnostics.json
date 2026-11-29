@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-11-28T20:54:54.906Z",
+  "generatedAt": "2026-11-29T02:03:41.713Z",
   "totalCandidates": 3000,
   "pendingSeo": 2220,
   "channelCounts": {
-    "pending": 711,
-    "wiki": 7,
-    "online": 1502
+    "pending": 712,
+    "online": 1501,
+    "wiki": 7
   },
   "fastClassCounts": {
-    "pending:pending": 711,
-    "wiki:pending": 7,
-    "online:pending": 1502
+    "pending:pending": 712,
+    "online:pending": 1501,
+    "wiki:pending": 7
   },
   "strategicCounts": {
-    "pending:0": 709,
+    "pending:0": 710,
+    "online:2": 618,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 618,
-    "online:1": 877,
+    "online:1": 876,
     "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1455
+      "count": 1454
     },
     {
       "id": "itch-newest-web",
-      "count": 1438
+      "count": 1437
     },
     {
       "id": "itch-new-feed",
-      "count": 1383
+      "count": 1382
     },
     {
       "id": "trends-rising-7d",
-      "count": 615
+      "count": 617
     },
     {
       "id": "itch-new-popular-web",
@@ -60,7 +60,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 222
+      "count": 223
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 124
+      "count": 126
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -275,6 +275,26 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Of The World",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 12,
+      "strategicCount": 2,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured",
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d"
       ]
     },
     {
@@ -713,24 +733,6 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
-      ]
-    },
-    {
-      "name": "Of The World",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     },
     {
