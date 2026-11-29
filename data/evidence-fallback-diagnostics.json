@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-11-29T10:21:03.952Z",
+  "generatedAt": "2026-11-29T18:52:36.527Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2219,
+  "pendingSeo": 2218,
   "channelCounts": {
-    "pending": 715,
+    "pending": 717,
     "wiki": 7,
-    "online": 1497
+    "online": 1494
   },
   "fastClassCounts": {
-    "pending:pending": 715,
+    "pending:pending": 717,
     "wiki:pending": 7,
-    "online:pending": 1497
+    "online:pending": 1494
   },
   "strategicCounts": {
-    "pending:0": 713,
+    "pending:0": 715,
     "wiki:0": 4,
-    "online:3": 8,
-    "online:2": 616,
-    "online:1": 873,
+    "online:3": 7,
+    "online:2": 617,
+    "online:1": 870,
     "wiki:1": 3,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1451
+      "count": 1448
     },
     {
       "id": "itch-newest-web",
-      "count": 1434
+      "count": 1431
     },
     {
       "id": "itch-new-feed",
-      "count": 1379
+      "count": 1376
     },
     {
       "id": "trends-rising-7d",
-      "count": 617
+      "count": 618
     },
     {
       "id": "itch-new-popular-web",
-      "count": 604
+      "count": 603
     },
     {
       "id": "itch-popular",
-      "count": 604
+      "count": 603
     },
     {
       "id": "trends-rising-30d",
-      "count": 469
+      "count": 471
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,15 +56,15 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 251
+      "count": 252
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 223
+      "count": 224
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 134
+      "count": 135
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -112,7 +112,7 @@
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -123,35 +123,15 @@
       "count": 4
     },
     {
-      "id": "crazygames-new",
+      "id": "lagged-new",
       "count": 2
     },
     {
-      "id": "lagged-new",
-      "count": 2
+      "id": "crazygames-new",
+      "count": 1
     }
   ],
   "samples": [
-    {
-      "name": "Deep Digger",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 3,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "crazygames-new"
-      ]
-    },
     {
       "name": "Sploob",
       "channel": "online",
@@ -295,6 +275,24 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Pour Party",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "y8-new"
       ]
     },
     {
