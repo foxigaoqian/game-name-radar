@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-01T12:13:00.499Z",
+  "generatedAt": "2026-12-02T10:50:31.747Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2214,
+  "pendingSeo": 2239,
   "channelCounts": {
-    "pending": 718,
-    "wiki": 7,
-    "online": 1489
+    "pending": 719,
+    "wiki": 17,
+    "online": 1503
   },
   "fastClassCounts": {
-    "pending:pending": 718,
-    "wiki:pending": 7,
-    "online:pending": 1489
+    "pending:pending": 719,
+    "wiki:pending": 17,
+    "online:pending": 1503
   },
   "strategicCounts": {
     "pending:0": 716,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 616,
-    "online:1": 866,
-    "wiki:1": 3,
-    "pending:1": 2
+    "online:2": 617,
+    "online:1": 879,
+    "wiki:1": 13,
+    "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1443
+      "count": 1456
     },
     {
       "id": "itch-newest-web",
-      "count": 1426
+      "count": 1439
     },
     {
       "id": "itch-new-feed",
-      "count": 1371
+      "count": 1384
     },
     {
       "id": "trends-rising-7d",
@@ -100,19 +100,19 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 22
+      "count": 23
     },
     {
       "id": "itch-featured",
-      "count": 22
+      "count": 23
     },
     {
       "id": "steam-popular-new",
-      "count": 13
+      "count": 23
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -124,7 +124,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 2
+      "count": 3
     },
     {
       "id": "crazygames-new",
