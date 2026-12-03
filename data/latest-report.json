@@ -1,44 +1,44 @@
 {
-  "scannedAt": "2026-12-02T10:50:00.466Z",
+  "scannedAt": "2026-12-03T13:20:20.006Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 278,
+  "totalAdded": 296,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 34
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 23
+      "added": 20
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
       "total": 10,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 5
+      "added": 20
     },
     {
       "ok": true,
@@ -52,7 +52,7 @@
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 48
     },
     {
       "ok": true,
@@ -73,21 +73,21 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 9
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
-      "total": 140,
-      "added": 1
+      "total": 141,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 52
+      "added": 48
     },
     {
       "ok": false,
@@ -99,8 +99,8 @@
       "ok": true,
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
-      "total": 81,
-      "added": 2
+      "total": 82,
+      "added": 4
     },
     {
       "ok": false,
@@ -127,10 +127,11 @@
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 7,
+      "added": 6
     },
     {
       "ok": false,
@@ -142,45 +143,45 @@
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 368,
+  "fastPassedCount": 369,
   "fastWatchCount": 218,
   "fastRejectedCount": 175,
   "youtubeEnabled": true,
   "youtubeConfigured": true,
   "youtubeVerified": 0,
   "youtubeErrors": 10,
-  "trendsVerified": 3,
-  "trendErrors": 1,
+  "trendsVerified": 7,
+  "trendErrors": 3,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 637,
-  "trendEligibleCount": 294,
-  "trendPendingCount": 60,
-  "trendValidatedCount": 420,
-  "risingCount": 2,
+  "seoPassedCount": 638,
+  "trendEligibleCount": 295,
+  "trendPendingCount": 295,
+  "trendValidatedCount": 426,
+  "risingCount": 3,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 509,
-    "reject": 1,
-    "pending": 2488,
+    "watch": 510,
+    "reject": 6,
+    "pending": 2482,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 420
+    "serpapi": 426
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
     "enabled": true,
     "month": "2026-12",
     "monthUsed": 245,
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
@@ -188,7 +189,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-02T10:49:59.092Z",
+    "checkedAt": "2026-12-03T13:20:18.798Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -206,7 +207,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 415,
+    "evidence-fallback": 423,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -225,7 +226,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-02",
+    "day": "2026-12-03",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -237,16 +238,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1943,
-    "wiki": 239,
-    "pending": 818
+    "online": 1936,
+    "wiki": 247,
+    "pending": 817
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 233
+    "weak": 241
   },
   "serperVerification": {
     "rushMode": true,
@@ -269,32 +270,39 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-02T10:50:31.412Z"
+    "ranAt": "2026-12-03T13:20:46.635Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2239,
-    "eligibleCount": 2,
-    "queueSize": 2,
-    "verified": 2,
+    "pendingCount": 2238,
+    "eligibleCount": 9,
+    "queueSize": 9,
+    "verified": 9,
     "channelVerified": {
       "online": 1,
-      "wiki": 1,
+      "wiki": 8,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 1,
       "watch": 0,
-      "weak": 1,
+      "weak": 8,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Vesper Survival Mod",
-      "GrimKeep"
+      "every last grain",
+      "Book Nook",
+      "Roll for Order: Sort Every Set!",
+      "KILLDOZER SIMULATOR",
+      "SCRAPSCRAP",
+      "Figure Drawing Garden",
+      "CRYMELIGHT",
+      "Hela: of Mice & Magic",
+      "Clear the Snow"
     ],
-    "ranAt": "2026-12-02T10:50:32.287Z"
+    "ranAt": "2026-12-03T13:20:47.552Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -318,16 +326,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-02T10:50:34.840Z"
+    "ranAt": "2026-12-03T13:20:50.433Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-02T10:50:35.319Z",
+    "checkedAt": "2026-12-03T13:20:50.848Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
     "uniqueAccountCount": 4,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 572,
+    "totalIndependentSearchesLeft": 569,
     "accounts": [
       {
         "accountFingerprint": "5dfaa092f348",
@@ -347,8 +355,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 184,
-        "totalSearchesLeft": 66,
+        "thisMonthUsage": 187,
+        "totalSearchesLeft": 63,
         "renewalDate": "2026-12-29"
       },
       {
@@ -391,7 +399,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-02T10:50:35.064Z",
+        "checkedAt": "2026-12-03T13:20:50.653Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -407,11 +415,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-29",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 184,
-        "planSearchesLeft": 66,
-        "totalSearchesLeft": 66,
+        "thisMonthUsage": 187,
+        "planSearchesLeft": 63,
+        "totalSearchesLeft": 63,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-02T10:50:35.150Z",
+        "checkedAt": "2026-12-03T13:20:50.709Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -431,7 +439,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-02T10:50:35.234Z",
+        "checkedAt": "2026-12-03T13:20:50.752Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -451,7 +459,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-02T10:50:35.319Z",
+        "checkedAt": "2026-12-03T13:20:50.848Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -466,12 +474,12 @@
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 349,
-      "rising": 0,
+      "validated": 350,
+      "rising": 1,
       "recommended": 0
     },
     "wiki": {
-      "validated": 70,
+      "validated": 75,
       "rising": 1,
       "recommended": 0
     },
@@ -484,19 +492,19 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 4,
-    "remainingAtStart": 551,
-    "queueSize": 4,
-    "verified": 3,
-    "errors": 1,
+    "remainingAtStart": 547,
+    "queueSize": 10,
+    "verified": 7,
+    "errors": 3,
     "quotaStopped": false,
     "tierCounts": {
-      "strong": 2,
+      "strong": 1,
       "secondary": 0,
-      "strategic": 1
+      "strategic": 6
     },
     "channelVerified": {
-      "online": 2,
-      "wiki": 1,
+      "online": 1,
+      "wiki": 6,
       "pending": 0
     },
     "pendingByTier": {
@@ -509,9 +517,13 @@
       "wiki": 0
     },
     "verifiedNames": [
-      "Vesper Survival Mod",
-      "Starforge",
-      "GrimKeep"
+      "every last grain",
+      "Roll for Order: Sort Every Set!",
+      "SCRAPSCRAP",
+      "CRYMELIGHT",
+      "Hela: of Mice & Magic",
+      "KILLDOZER SIMULATOR",
+      "Clear the Snow"
     ],
     "caps": {
       "online": 999,
@@ -537,13 +549,13 @@
         "envName": "SERPAPI_API_KEY_2",
         "ok": true,
         "error": null,
-        "verified": 3,
+        "verified": 7,
         "channelVerified": {
-          "online": 2,
-          "wiki": 1,
+          "online": 1,
+          "wiki": 6,
           "pending": 0
         },
-        "errors": 1,
+        "errors": 3,
         "quotaStopped": false
       },
       "3": {
@@ -573,16 +585,16 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-02T10:50:54.162Z"
+    "ranAt": "2026-12-03T13:23:45.489Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 4,
     "month": "2026-12",
-    "monthUsed": 433,
-    "day": "2026-12-02",
-    "dayUsed": 4,
+    "monthUsed": 443,
+    "day": "2026-12-03",
+    "dayUsed": 10,
     "monthlyLimit": 980,
     "dailyLimit": 980,
     "accounts": {
@@ -596,11 +608,11 @@
       },
       "2": {
         "envName": "SERPAPI_API_KEY_2",
-        "monthUsed": 188,
-        "dayUsed": 4,
+        "monthUsed": 198,
+        "dayUsed": 10,
         "monthlyLimit": 245,
         "dailyLimit": 245,
-        "updatedAt": "2026-12-02T10:50:45.927Z"
+        "updatedAt": "2026-12-03T13:23:41.440Z"
       },
       "3": {
         "envName": "SERPAPI_API_KEY_3",
@@ -619,7 +631,7 @@
         "updatedAt": "2026-11-10T02:44:12.164Z"
       }
     },
-    "updatedAt": "2026-12-02T10:50:54.212Z"
+    "updatedAt": "2026-12-03T13:23:45.542Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
@@ -662,6 +674,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-02T10:50:54.897Z"
+    "ranAt": "2026-12-03T13:23:46.219Z"
   }
 }

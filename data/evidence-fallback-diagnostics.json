@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-02T10:50:31.747Z",
+  "generatedAt": "2026-12-03T13:20:47.009Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2239,
+  "pendingSeo": 2238,
   "channelCounts": {
-    "pending": 719,
-    "wiki": 17,
-    "online": 1503
+    "pending": 718,
+    "online": 1495,
+    "wiki": 25
   },
   "fastClassCounts": {
-    "pending:pending": 719,
-    "wiki:pending": 17,
-    "online:pending": 1503
+    "pending:pending": 718,
+    "online:pending": 1495,
+    "wiki:pending": 25
   },
   "strategicCounts": {
     "pending:0": 716,
+    "online:1": 872,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 617,
-    "online:1": 879,
-    "wiki:1": 13,
-    "pending:1": 3
+    "online:2": 616,
+    "wiki:1": 21,
+    "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1456
+      "count": 1448
     },
     {
       "id": "itch-newest-web",
-      "count": 1439
+      "count": 1431
     },
     {
       "id": "itch-new-feed",
-      "count": 1384
+      "count": 1376
     },
     {
       "id": "trends-rising-7d",
-      "count": 619
+      "count": 620
     },
     {
       "id": "itch-new-popular-web",
-      "count": 603
+      "count": 604
     },
     {
       "id": "itch-popular",
-      "count": 603
+      "count": 604
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 292
+      "count": 293
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -83,6 +83,10 @@
       "count": 42
     },
     {
+      "id": "steam-popular-new",
+      "count": 31
+    },
+    {
       "id": "newgrounds-latest",
       "count": 30
     },
@@ -100,19 +104,15 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 23
+      "count": 22
     },
     {
       "id": "itch-featured",
-      "count": 23
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 23
+      "count": 22
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -124,7 +124,7 @@
     },
     {
       "id": "lagged-new",
-      "count": 3
+      "count": 2
     },
     {
       "id": "crazygames-new",
@@ -377,25 +377,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Lighthouse",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -1130,6 +1111,24 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Dungeonbound (In Development)",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
       ]
     }
   ]
