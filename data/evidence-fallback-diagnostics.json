@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-03T13:20:47.009Z",
+  "generatedAt": "2026-12-04T08:23:37.021Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2238,
+  "pendingSeo": 2235,
   "channelCounts": {
-    "pending": 718,
-    "online": 1495,
-    "wiki": 25
+    "pending": 723,
+    "wiki": 28,
+    "online": 1484
   },
   "fastClassCounts": {
-    "pending:pending": 718,
-    "online:pending": 1495,
-    "wiki:pending": 25
+    "pending:pending": 723,
+    "wiki:pending": 28,
+    "online:pending": 1484
   },
   "strategicCounts": {
-    "pending:0": 716,
-    "online:1": 872,
+    "pending:0": 720,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 616,
-    "wiki:1": 21,
-    "pending:1": 2
+    "online:2": 617,
+    "online:1": 860,
+    "wiki:1": 24,
+    "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1448
+      "count": 1437
     },
     {
       "id": "itch-newest-web",
-      "count": 1431
+      "count": 1420
     },
     {
       "id": "itch-new-feed",
-      "count": 1376
+      "count": 1364
     },
     {
       "id": "trends-rising-7d",
-      "count": 620
+      "count": 624
     },
     {
       "id": "itch-new-popular-web",
@@ -48,11 +48,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 473
+      "count": 472
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 293
+      "count": 294
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -60,7 +60,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 225
+      "count": 230
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -68,11 +68,11 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 125
+      "count": 124
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 102
+      "count": 101
     },
     {
       "id": "steam-latest-indie",
@@ -84,7 +84,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 31
+      "count": 34
     },
     {
       "id": "newgrounds-latest",
@@ -104,11 +104,11 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 22
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 22
+      "count": 24
     },
     {
       "id": "y8-new",
@@ -527,27 +527,6 @@
       ]
     },
     {
-      "name": "PW7A",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 7,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
       "name": "Oh Shear!",
       "channel": "online",
       "fastClass": "pending",
@@ -734,6 +713,24 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "The Wormchelor: A Dating Show for Worms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
       ]
     },
     {
