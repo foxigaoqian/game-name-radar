@@ -1,63 +1,62 @@
 {
-  "generatedAt": "2026-12-05T00:12:17.727Z",
+  "generatedAt": "2026-12-05T07:42:51.141Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2224,
+  "pendingSeo": 2221,
   "channelCounts": {
-    "pending": 726,
-    "wiki": 12,
-    "online": 1486
+    "pending": 728,
+    "wiki": 11,
+    "online": 1482
   },
   "fastClassCounts": {
-    "pending:pending": 726,
-    "wiki:pending": 12,
-    "online:pending": 1486
+    "pending:pending": 728,
+    "wiki:pending": 11,
+    "online:pending": 1482
   },
   "strategicCounts": {
-    "pending:0": 723,
+    "pending:0": 725,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 617,
-    "online:1": 862,
-    "wiki:2": 2,
-    "wiki:1": 6,
+    "online:2": 619,
+    "online:1": 856,
+    "wiki:1": 7,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1439
+      "count": 1435
     },
     {
       "id": "itch-newest-web",
-      "count": 1422
+      "count": 1418
     },
     {
       "id": "itch-new-feed",
-      "count": 1366
+      "count": 1362
     },
     {
       "id": "trends-rising-7d",
-      "count": 627
+      "count": 628
     },
     {
       "id": "itch-new-popular-web",
-      "count": 604
+      "count": 605
     },
     {
       "id": "itch-popular",
-      "count": 604
+      "count": 605
     },
     {
       "id": "trends-rising-30d",
-      "count": 477
+      "count": 480
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 296
+      "count": 297
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 254
+      "count": 256
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -73,15 +72,15 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 102
+      "count": 103
     },
     {
       "id": "steam-latest-indie",
-      "count": 44
+      "count": 42
     },
     {
       "id": "steam-new",
-      "count": 44
+      "count": 42
     },
     {
       "id": "newgrounds-latest",
@@ -109,11 +108,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 18
+      "count": 17
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -279,6 +278,24 @@
       ]
     },
     {
+      "name": "Block Puzzle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 18,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "y8-new"
+      ]
+    },
+    {
       "name": "A Thousand Cloys",
       "channel": "online",
       "fastClass": "pending",
@@ -378,6 +395,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "The Evertree Must Live",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1090,43 +1126,6 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "WASH 'EM ALL",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Dungeonbound (In Development)",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured"
       ]
     }
   ]
