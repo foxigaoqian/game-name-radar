@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-04T17:25:50.815Z",
+  "scannedAt": "2026-12-05T00:11:43.503Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 215,
+  "totalAdded": 272,
   "sources": [
     {
       "ok": true,
@@ -24,7 +24,7 @@
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 35
+      "added": 34
     },
     {
       "ok": true,
@@ -38,14 +38,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 29
+      "added": 45
     },
     {
       "ok": true,
@@ -66,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 11
+      "added": 4
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 44
+      "added": 47
     },
     {
       "ok": false,
@@ -100,65 +100,71 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 1
+      "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 11,
+      "added": 9
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 15,
+      "added": 9
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 7,
+      "added": 6
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 20,
+      "added": 14
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 11,
+      "added": 4
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "error": "Unexpected token 'L', \"L><HEAD><m\"... is not valid JSON"
+      "total": 12,
+      "added": 7
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 370,
-  "fastWatchCount": 218,
-  "fastRejectedCount": 177,
+  "fastPassedCount": 371,
+  "fastWatchCount": 227,
+  "fastRejectedCount": 178,
   "youtubeEnabled": true,
   "youtubeConfigured": true,
   "youtubeVerified": 0,
   "youtubeErrors": 10,
-  "trendsVerified": 21,
-  "trendErrors": 0,
+  "trendsVerified": 4,
+  "trendErrors": 1,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 641,
-  "trendEligibleCount": 296,
-  "trendPendingCount": 295,
+  "seoPassedCount": 652,
+  "trendEligibleCount": 297,
+  "trendPendingCount": 288,
   "trendValidatedCount": 435,
   "risingCount": 5,
   "globalRisingCount": 0,
@@ -166,8 +172,8 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 522,
-    "reject": 3,
+    "watch": 525,
+    "reject": 0,
     "pending": 2473,
     "error": 0
   },
@@ -180,7 +186,7 @@
     "enabled": true,
     "month": "2026-12",
     "monthUsed": 245,
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
@@ -188,7 +194,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-04T17:25:49.574Z",
+    "checkedAt": "2026-12-05T00:11:42.374Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -225,7 +231,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-04",
+    "day": "2026-12-05",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -237,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1934,
-    "wiki": 244,
-    "pending": 822
+    "online": 1929,
+    "wiki": 246,
+    "pending": 825
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 238
+    "weak": 240
   },
   "serperVerification": {
     "rushMode": true,
@@ -259,7 +265,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 90,
+    "queueSize": 87,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -269,44 +275,33 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-04T17:26:18.055Z"
+    "ranAt": "2026-12-05T00:12:17.461Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2235,
-    "eligibleCount": 14,
-    "queueSize": 14,
-    "verified": 14,
+    "pendingCount": 2224,
+    "eligibleCount": 3,
+    "queueSize": 3,
+    "verified": 3,
     "channelVerified": {
-      "online": 1,
-      "wiki": 13,
+      "online": 0,
+      "wiki": 3,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 9,
-      "weak": 4,
+      "pass": 0,
+      "watch": 3,
+      "weak": 0,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Open Floor Plan",
-      "Ready or Not: The Fifth Gate",
-      "Thief: The Dark Project Remastered",
-      "Dumpster Gang",
-      "Aeterna Lucis",
-      "DRAGON QUEST MONSTERS: The Withered World",
-      "Corner Cutters",
-      "Quadrillion Carrots",
-      "Warhammer 40,000: Dawn of War IV",
-      "Rayman Legends Retold",
-      "Fantasy Blacksmith Simulator",
-      "PowerWash Simulator 2 - Barbie™ Pack",
-      "Debauchery & Magic",
-      "Dinghai: The Ocean Pillar"
+      "DungeonBox",
+      "Horde of Distraction",
+      "Dirt Town"
     ],
-    "ranAt": "2026-12-04T17:26:18.729Z"
+    "ranAt": "2026-12-05T00:12:18.195Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -330,16 +325,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-04T17:26:21.129Z"
+    "ranAt": "2026-12-05T00:12:21.468Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-04T17:26:21.692Z",
+    "checkedAt": "2026-12-05T00:12:21.903Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
     "uniqueAccountCount": 4,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 548,
+    "totalIndependentSearchesLeft": 527,
     "accounts": [
       {
         "accountFingerprint": "5dfaa092f348",
@@ -359,8 +354,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 208,
-        "totalSearchesLeft": 42,
+        "thisMonthUsage": 229,
+        "totalSearchesLeft": 21,
         "renewalDate": "2026-12-29"
       },
       {
@@ -403,7 +398,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-04T17:26:21.327Z",
+        "checkedAt": "2026-12-05T00:12:21.734Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -419,11 +414,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-29",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 208,
-        "planSearchesLeft": 42,
-        "totalSearchesLeft": 42,
+        "thisMonthUsage": 229,
+        "planSearchesLeft": 21,
+        "totalSearchesLeft": 21,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-04T17:26:21.446Z",
+        "checkedAt": "2026-12-05T00:12:21.789Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -443,7 +438,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-04T17:26:21.561Z",
+        "checkedAt": "2026-12-05T00:12:21.838Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -463,7 +458,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-04T17:26:21.692Z",
+        "checkedAt": "2026-12-05T00:12:21.903Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -496,19 +491,19 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 4,
-    "remainingAtStart": 524,
-    "queueSize": 21,
-    "verified": 21,
-    "errors": 0,
+    "remainingAtStart": 503,
+    "queueSize": 5,
+    "verified": 4,
+    "errors": 1,
     "quotaStopped": false,
     "tierCounts": {
-      "strong": 8,
-      "secondary": 9,
-      "strategic": 4
+      "strong": 1,
+      "secondary": 3,
+      "strategic": 0
     },
     "channelVerified": {
-      "online": 7,
-      "wiki": 14,
+      "online": 1,
+      "wiki": 3,
       "pending": 0
     },
     "pendingByTier": {
@@ -521,27 +516,10 @@
       "wiki": 0
     },
     "verifiedNames": [
-      "Obby: +1 Laser to Break Walls",
-      "Obby: +1 Digging Power per Click",
-      "Open Floor Plan",
-      "Phantom Blade Zero",
-      "gta vi",
-      "Wheee",
-      "sidequest",
-      "GridLock",
-      "Dumpster Gang",
-      "Aeterna Lucis",
-      "Corner Cutters",
-      "Quadrillion Carrots",
-      "Rayman Legends Retold",
-      "Ready or Not: The Fifth Gate",
-      "Thief: The Dark Project Remastered",
-      "DRAGON QUEST MONSTERS: The Withered World",
-      "Fantasy Blacksmith Simulator",
-      "Debauchery & Magic",
-      "Dinghai: The Ocean Pillar",
-      "PowerWash Simulator 2 - Barbie™ Pack",
-      "The Crust"
+      "every last grain",
+      "DungeonBox",
+      "Horde of Distraction",
+      "Dirt Town"
     ],
     "caps": {
       "online": 999,
@@ -567,13 +545,13 @@
         "envName": "SERPAPI_API_KEY_2",
         "ok": true,
         "error": null,
-        "verified": 21,
+        "verified": 4,
         "channelVerified": {
-          "online": 7,
-          "wiki": 14,
+          "online": 1,
+          "wiki": 3,
           "pending": 0
         },
-        "errors": 0,
+        "errors": 1,
         "quotaStopped": false
       },
       "3": {
@@ -603,16 +581,16 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-04T17:30:00.391Z"
+    "ranAt": "2026-12-05T00:12:38.671Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 4,
     "month": "2026-12",
-    "monthUsed": 477,
-    "day": "2026-12-04",
-    "dayUsed": 34,
+    "monthUsed": 482,
+    "day": "2026-12-05",
+    "dayUsed": 5,
     "monthlyLimit": 980,
     "dailyLimit": 980,
     "accounts": {
@@ -626,11 +604,11 @@
       },
       "2": {
         "envName": "SERPAPI_API_KEY_2",
-        "monthUsed": 232,
-        "dayUsed": 34,
+        "monthUsed": 237,
+        "dayUsed": 5,
         "monthlyLimit": 245,
         "dailyLimit": 245,
-        "updatedAt": "2026-12-04T17:29:28.093Z"
+        "updatedAt": "2026-12-05T00:12:35.337Z"
       },
       "3": {
         "envName": "SERPAPI_API_KEY_3",
@@ -649,7 +627,7 @@
         "updatedAt": "2026-11-10T02:44:12.164Z"
       }
     },
-    "updatedAt": "2026-12-04T17:30:00.430Z"
+    "updatedAt": "2026-12-05T00:12:38.713Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
@@ -692,6 +670,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-04T17:30:00.859Z"
+    "ranAt": "2026-12-05T00:12:39.219Z"
   }
 }

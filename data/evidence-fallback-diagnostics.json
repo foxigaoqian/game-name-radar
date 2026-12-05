@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2026-12-04T17:26:18.337Z",
+  "generatedAt": "2026-12-05T00:12:17.727Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2235,
+  "pendingSeo": 2224,
   "channelCounts": {
-    "pending": 723,
-    "wiki": 20,
-    "online": 1492
+    "pending": 726,
+    "wiki": 12,
+    "online": 1486
   },
   "fastClassCounts": {
-    "pending:pending": 723,
-    "wiki:pending": 20,
-    "online:pending": 1492
+    "pending:pending": 726,
+    "wiki:pending": 12,
+    "online:pending": 1486
   },
   "strategicCounts": {
-    "pending:0": 720,
+    "pending:0": 723,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 618,
-    "online:1": 867,
-    "wiki:1": 16,
+    "online:2": 617,
+    "online:1": 862,
+    "wiki:2": 2,
+    "wiki:1": 6,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1444
+      "count": 1439
     },
     {
       "id": "itch-newest-web",
-      "count": 1427
+      "count": 1422
     },
     {
       "id": "itch-new-feed",
-      "count": 1371
+      "count": 1366
     },
     {
       "id": "trends-rising-7d",
-      "count": 624
+      "count": 627
     },
     {
       "id": "itch-new-popular-web",
@@ -48,39 +49,39 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 472
+      "count": 477
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 294
+      "count": 296
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 252
+      "count": 254
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 230
+      "count": 231
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 136
+      "count": 139
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 124
+      "count": 125
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 101
+      "count": 102
     },
     {
       "id": "steam-latest-indie",
-      "count": 42
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 42
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -99,10 +100,6 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
-      "count": 26
-    },
-    {
       "id": "itch-featured-feed",
       "count": 24
     },
@@ -111,8 +108,12 @@
       "count": 24
     },
     {
+      "id": "steam-popular-new",
+      "count": 18
+    },
+    {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -123,12 +124,12 @@
       "count": 4
     },
     {
-      "id": "crazygames-new",
+      "id": "lagged-new",
       "count": 2
     },
     {
-      "id": "lagged-new",
-      "count": 2
+      "id": "crazygames-new",
+      "count": 1
     }
   ],
   "samples": [
