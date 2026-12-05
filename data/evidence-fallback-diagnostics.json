@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-05T16:36:39.097Z",
+  "generatedAt": "2026-12-05T22:51:13.295Z",
   "totalCandidates": 3000,
   "pendingSeo": 2227,
   "channelCounts": {
-    "pending": 728,
-    "wiki": 9,
-    "online": 1490
+    "pending": 729,
+    "wiki": 16,
+    "online": 1482
   },
   "fastClassCounts": {
-    "pending:pending": 728,
-    "wiki:pending": 9,
-    "online:pending": 1490
+    "pending:pending": 729,
+    "wiki:pending": 16,
+    "online:pending": 1482
   },
   "strategicCounts": {
-    "pending:0": 725,
+    "pending:0": 726,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 618,
-    "online:1": 865,
-    "wiki:1": 5,
+    "online:2": 619,
+    "online:1": 856,
+    "wiki:1": 12,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1443
+      "count": 1435
     },
     {
       "id": "itch-newest-web",
-      "count": 1426
+      "count": 1418
     },
     {
       "id": "itch-new-feed",
-      "count": 1370
+      "count": 1362
     },
     {
       "id": "trends-rising-7d",
-      "count": 628
+      "count": 631
     },
     {
       "id": "itch-new-popular-web",
-      "count": 605
+      "count": 606
     },
     {
       "id": "itch-popular",
-      "count": 605
+      "count": 606
     },
     {
       "id": "trends-rising-30d",
-      "count": 480
+      "count": 481
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 297
+      "count": 299
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 256
+      "count": 257
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 125
+      "count": 126
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 15
+      "count": 22
     },
     {
       "id": "y8-new",
@@ -377,6 +377,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "封邨 Fung Wan",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1100,25 +1119,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "WASH 'EM ALL",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
