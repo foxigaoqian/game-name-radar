@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-06T03:55:26.982Z",
+  "scannedAt": "2026-12-06T13:27:30.910Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 256,
+  "totalAdded": 262,
   "sources": [
     {
       "ok": true,
@@ -17,7 +17,7 @@
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 1
+      "added": 5
     },
     {
       "ok": true,
@@ -38,35 +38,35 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 46
+      "added": 38
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 5
+      "added": 11
     },
     {
       "ok": true,
@@ -80,14 +80,14 @@
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 44
+      "added": 43
     },
     {
       "ok": false,
@@ -100,86 +100,86 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 0
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 7,
-      "added": 3
+      "total": 12,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 11,
-      "added": 6
+      "total": 14,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 8,
-      "added": 4
+      "total": 10,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 19,
-      "added": 8
+      "total": 24,
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 17,
-      "added": 12
+      "total": 12,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 13,
-      "added": 6
+      "total": 12,
+      "added": 2
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 372,
-  "fastWatchCount": 218,
+  "fastPassedCount": 373,
+  "fastWatchCount": 223,
   "fastRejectedCount": 180,
   "youtubeEnabled": true,
   "youtubeConfigured": true,
   "youtubeVerified": 0,
   "youtubeErrors": 10,
-  "trendsVerified": 10,
-  "trendErrors": 0,
+  "trendsVerified": 4,
+  "trendErrors": 1,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 646,
-  "trendEligibleCount": 297,
-  "trendPendingCount": 294,
-  "trendValidatedCount": 436,
-  "risingCount": 4,
+  "seoPassedCount": 652,
+  "trendEligibleCount": 298,
+  "trendPendingCount": 295,
+  "trendValidatedCount": 434,
+  "risingCount": 3,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 2,
     "watch": 523,
-    "reject": 3,
-    "pending": 2472,
+    "reject": 1,
+    "pending": 2474,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 436
+    "serpapi": 434
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
@@ -194,7 +194,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-06T03:55:26.065Z",
+    "checkedAt": "2026-12-06T13:27:29.685Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -212,7 +212,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 432,
+    "evidence-fallback": 430,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -243,8 +243,8 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1926,
-    "wiki": 242,
+    "online": 1927,
+    "wiki": 241,
     "pending": 832
   },
   "wikiPrelaunchModelVersion": 2,
@@ -252,7 +252,7 @@
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 236
+    "weak": 235
   },
   "serperVerification": {
     "rushMode": true,
@@ -265,7 +265,7 @@
     "limit": 90,
     "onlineLimit": 63,
     "wikiLimit": 27,
-    "queueSize": 90,
+    "queueSize": 84,
     "verified": 0,
     "verifiedByChannel": {
       "online": 0,
@@ -275,40 +275,32 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-06T03:55:54.017Z"
+    "ranAt": "2026-12-06T13:28:01.331Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2230,
-    "eligibleCount": 10,
-    "queueSize": 10,
-    "verified": 10,
+    "pendingCount": 2224,
+    "eligibleCount": 2,
+    "queueSize": 2,
+    "verified": 2,
     "channelVerified": {
-      "online": 1,
-      "wiki": 9,
+      "online": 0,
+      "wiki": 2,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 6,
-      "weak": 3,
+      "pass": 0,
+      "watch": 1,
+      "weak": 1,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Perfectly Cut Whiplash!",
-      "Lost Bitcoin",
-      "veadotube",
-      "Ready or Not: The Fifth Gate",
-      "Thief: The Dark Project Remastered",
-      "Dumpster Gang",
-      "DRAGON QUEST MONSTERS: The Withered World",
-      "Quadrillion Carrots",
-      "Fantasy Blacksmith Simulator",
-      "HUNGER"
+      "The Regreening",
+      "LYSSA: Goddess of Rage"
     ],
-    "ranAt": "2026-12-06T03:55:54.704Z"
+    "ranAt": "2026-12-06T13:28:02.253Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -332,16 +324,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-06T03:55:57.265Z"
+    "ranAt": "2026-12-06T13:28:04.839Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-06T03:55:57.636Z",
+    "checkedAt": "2026-12-06T13:28:05.166Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
     "uniqueAccountCount": 4,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 513,
+    "totalIndependentSearchesLeft": 503,
     "accounts": [
       {
         "accountFingerprint": "5dfaa092f348",
@@ -372,8 +364,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 3,
-        "totalSearchesLeft": 247,
+        "thisMonthUsage": 13,
+        "totalSearchesLeft": 237,
         "renewalDate": "2026-12-29"
       },
       {
@@ -405,7 +397,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-06T03:55:57.463Z",
+        "checkedAt": "2026-12-06T13:28:05.043Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -425,7 +417,7 @@
         "planSearchesLeft": 10,
         "totalSearchesLeft": 10,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-06T03:55:57.521Z",
+        "checkedAt": "2026-12-06T13:28:05.090Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -441,11 +433,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-29",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 3,
-        "planSearchesLeft": 247,
-        "totalSearchesLeft": 247,
+        "thisMonthUsage": 13,
+        "planSearchesLeft": 237,
+        "totalSearchesLeft": 237,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-06T03:55:57.584Z",
+        "checkedAt": "2026-12-06T13:28:05.128Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -465,7 +457,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-06T03:55:57.636Z",
+        "checkedAt": "2026-12-06T13:28:05.166Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -481,11 +473,11 @@
   "channelOpportunityCounts": {
     "online": {
       "validated": 353,
-      "rising": 1,
+      "rising": 0,
       "recommended": 0
     },
     "wiki": {
-      "validated": 82,
+      "validated": 80,
       "rising": 2,
       "recommended": 0
     },
@@ -498,19 +490,19 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 4,
-    "remainingAtStart": 487,
-    "queueSize": 10,
-    "verified": 10,
-    "errors": 0,
+    "remainingAtStart": 477,
+    "queueSize": 5,
+    "verified": 4,
+    "errors": 1,
     "quotaStopped": false,
     "tierCounts": {
       "strong": 1,
-      "secondary": 6,
-      "strategic": 3
+      "secondary": 1,
+      "strategic": 2
     },
     "channelVerified": {
       "online": 1,
-      "wiki": 9,
+      "wiki": 3,
       "pending": 0
     },
     "pendingByTier": {
@@ -523,16 +515,10 @@
       "wiki": 0
     },
     "verifiedNames": [
-      "Perfectly Cut Whiplash!",
-      "veadotube",
-      "Dumpster Gang",
-      "Quadrillion Carrots",
-      "Ready or Not: The Fifth Gate",
-      "Thief: The Dark Project Remastered",
-      "DRAGON QUEST MONSTERS: The Withered World",
-      "Lost Bitcoin",
-      "Fantasy Blacksmith Simulator",
-      "HUNGER"
+      "every last grain",
+      "LYSSA: Goddess of Rage",
+      "The Regreening",
+      "Rayman Legends Retold"
     ],
     "caps": {
       "online": 999,
@@ -571,13 +557,13 @@
         "envName": "SERPAPI_API_KEY_3",
         "ok": true,
         "error": null,
-        "verified": 10,
+        "verified": 4,
         "channelVerified": {
           "online": 1,
-          "wiki": 9,
+          "wiki": 3,
           "pending": 0
         },
-        "errors": 0,
+        "errors": 1,
         "quotaStopped": false
       },
       "4": {
@@ -594,16 +580,16 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-06T03:56:45.568Z"
+    "ranAt": "2026-12-06T13:28:24.184Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 4,
     "month": "2026-12",
-    "monthUsed": 503,
+    "monthUsed": 508,
     "day": "2026-12-06",
-    "dayUsed": 10,
+    "dayUsed": 15,
     "monthlyLimit": 980,
     "dailyLimit": 980,
     "accounts": {
@@ -625,11 +611,11 @@
       },
       "3": {
         "envName": "SERPAPI_API_KEY_3",
-        "monthUsed": 13,
-        "dayUsed": 10,
+        "monthUsed": 18,
+        "dayUsed": 15,
         "monthlyLimit": 245,
         "dailyLimit": 245,
-        "updatedAt": "2026-12-06T03:56:32.368Z"
+        "updatedAt": "2026-12-06T13:28:16.446Z"
       },
       "4": {
         "envName": "SERPAPI_API_KEY_4",
@@ -640,7 +626,7 @@
         "updatedAt": "2026-11-10T02:44:12.164Z"
       }
     },
-    "updatedAt": "2026-12-06T03:56:45.659Z"
+    "updatedAt": "2026-12-06T13:28:24.233Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
@@ -683,6 +669,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-06T03:56:46.112Z"
+    "ranAt": "2026-12-06T13:28:24.891Z"
   }
 }
