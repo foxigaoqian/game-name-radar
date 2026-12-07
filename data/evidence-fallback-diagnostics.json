@@ -1,39 +1,38 @@
 {
-  "generatedAt": "2026-12-06T21:30:00.582Z",
+  "generatedAt": "2026-12-07T02:53:50.232Z",
   "totalCandidates": 3000,
   "pendingSeo": 2223,
   "channelCounts": {
     "pending": 734,
-    "wiki": 10,
-    "online": 1479
+    "wiki": 7,
+    "online": 1482
   },
   "fastClassCounts": {
     "pending:pending": 734,
-    "wiki:pending": 10,
-    "online:pending": 1479
+    "wiki:pending": 7,
+    "online:pending": 1482
   },
   "strategicCounts": {
-    "pending:0": 731,
+    "pending:0": 732,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 619,
-    "online:1": 853,
-    "wiki:2": 1,
-    "wiki:1": 5,
-    "pending:1": 3
+    "online:2": 620,
+    "online:1": 855,
+    "wiki:1": 3,
+    "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1432
+      "count": 1435
     },
     {
       "id": "itch-newest-web",
-      "count": 1415
+      "count": 1418
     },
     {
       "id": "itch-new-feed",
-      "count": 1359
+      "count": 1363
     },
     {
       "id": "trends-rising-7d",
@@ -41,15 +40,15 @@
     },
     {
       "id": "itch-new-popular-web",
-      "count": 606
+      "count": 607
     },
     {
       "id": "itch-popular",
-      "count": 606
+      "count": 607
     },
     {
       "id": "trends-rising-30d",
-      "count": 483
+      "count": 484
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -57,7 +56,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 258
+      "count": 260
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -77,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 42
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 42
     },
     {
       "id": "newgrounds-latest",
@@ -101,15 +100,15 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 24
+      "count": 23
     },
     {
       "id": "itch-featured",
-      "count": 24
+      "count": 23
     },
     {
       "id": "steam-popular-new",
-      "count": 16
+      "count": 13
     },
     {
       "id": "y8-new",
@@ -378,6 +377,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "方块■增量（Block ■ Incremental）",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1102,25 +1120,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "WASH 'EM ALL",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
