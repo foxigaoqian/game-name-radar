@@ -1,38 +1,39 @@
 {
-  "generatedAt": "2026-12-07T13:19:19.743Z",
+  "generatedAt": "2026-12-08T03:11:22.520Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2224,
+  "pendingSeo": 2226,
   "channelCounts": {
-    "pending": 735,
-    "wiki": 6,
-    "online": 1483
+    "pending": 734,
+    "wiki": 14,
+    "online": 1478
   },
   "fastClassCounts": {
-    "pending:pending": 735,
-    "wiki:pending": 6,
-    "online:pending": 1483
+    "pending:pending": 734,
+    "wiki:pending": 14,
+    "online:pending": 1478
   },
   "strategicCounts": {
-    "pending:0": 733,
+    "pending:0": 732,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 621,
-    "online:1": 855,
-    "wiki:1": 2,
-    "pending:1": 2
+    "online:1": 850,
+    "wiki:1": 9,
+    "pending:1": 2,
+    "wiki:2": 1
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1434
+      "count": 1429
     },
     {
       "id": "itch-newest-web",
-      "count": 1417
+      "count": 1412
     },
     {
       "id": "itch-new-feed",
-      "count": 1362
+      "count": 1357
     },
     {
       "id": "trends-rising-7d",
@@ -48,7 +49,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 484
+      "count": 485
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,7 +57,7 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 260
+      "count": 261
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 42
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 42
+      "count": 43
     },
     {
       "id": "newgrounds-latest",
@@ -108,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 20
     },
     {
       "id": "y8-new",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
@@ -128,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
