@@ -1,51 +1,51 @@
 {
-  "generatedAt": "2026-12-08T03:11:22.520Z",
+  "generatedAt": "2026-12-08T14:22:25.777Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2226,
+  "pendingSeo": 2223,
   "channelCounts": {
     "pending": 734,
-    "wiki": 14,
-    "online": 1478
+    "wiki": 16,
+    "online": 1473
   },
   "fastClassCounts": {
     "pending:pending": 734,
-    "wiki:pending": 14,
-    "online:pending": 1478
+    "wiki:pending": 16,
+    "online:pending": 1473
   },
   "strategicCounts": {
     "pending:0": 732,
     "wiki:0": 4,
     "online:3": 7,
-    "online:2": 621,
-    "online:1": 850,
-    "wiki:1": 9,
-    "pending:1": 2,
-    "wiki:2": 1
+    "online:2": 622,
+    "online:1": 844,
+    "wiki:2": 2,
+    "wiki:1": 10,
+    "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1429
+      "count": 1424
     },
     {
       "id": "itch-newest-web",
-      "count": 1412
+      "count": 1407
     },
     {
       "id": "itch-new-feed",
-      "count": 1357
+      "count": 1352
     },
     {
       "id": "trends-rising-7d",
-      "count": 637
+      "count": 636
     },
     {
       "id": "itch-new-popular-web",
-      "count": 607
+      "count": 608
     },
     {
       "id": "itch-popular",
-      "count": 607
+      "count": 608
     },
     {
       "id": "trends-rising-30d",
@@ -61,7 +61,7 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 232
+      "count": 231
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -77,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -109,11 +109,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 20
+      "count": 22
     },
     {
       "id": "y8-new",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-top-wishlist",
@@ -129,7 +129,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
