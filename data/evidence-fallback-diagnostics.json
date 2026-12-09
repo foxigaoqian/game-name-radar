@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-09T00:58:57.261Z",
+  "generatedAt": "2026-12-09T12:45:02.968Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2214,
+  "pendingSeo": 2217,
   "channelCounts": {
-    "pending": 733,
+    "pending": 737,
     "wiki": 15,
-    "online": 1466
+    "online": 1465
   },
   "fastClassCounts": {
-    "pending:pending": 733,
+    "pending:pending": 737,
     "wiki:pending": 15,
-    "online:pending": 1466
+    "online:pending": 1465
   },
   "strategicCounts": {
-    "pending:0": 731,
+    "pending:0": 732,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 622,
+    "online:1": 836,
     "wiki:1": 11,
-    "online:1": 837,
-    "pending:1": 2
+    "pending:1": 5
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1417
+      "count": 1416
     },
     {
       "id": "itch-newest-web",
-      "count": 1400
+      "count": 1399
     },
     {
       "id": "itch-new-feed",
-      "count": 1345
+      "count": 1344
     },
     {
       "id": "trends-rising-7d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 305
+      "count": 306
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 126
+      "count": 125
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -76,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 43
+      "count": 42
     },
     {
       "id": "steam-new",
-      "count": 43
+      "count": 42
     },
     {
       "id": "newgrounds-latest",
@@ -100,15 +100,15 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 23
+      "count": 26
     },
     {
       "id": "itch-featured",
-      "count": 23
+      "count": 26
     },
     {
       "id": "steam-popular-new",
-      "count": 20
+      "count": 21
     },
     {
       "id": "y8-new",
@@ -119,16 +119,16 @@
       "count": 5
     },
     {
-      "id": "lagged-new",
-      "count": 4
-    },
-    {
       "id": "poki-new",
       "count": 4
     },
     {
+      "id": "lagged-new",
+      "count": 3
+    },
+    {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
@@ -377,25 +377,6 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "方块■增量（Block ■ Incremental）",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -732,6 +713,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "方块■增量（Block ■ Incremental）",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
