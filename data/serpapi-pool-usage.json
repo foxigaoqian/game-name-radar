@@ -2,9 +2,9 @@
   "enabled": true,
   "configuredSlots": 4,
   "month": "2026-12",
-  "monthUsed": 932,
-  "day": "2026-12-08",
-  "dayUsed": 417,
+  "monthUsed": 938,
+  "day": "2026-12-09",
+  "dayUsed": 6,
   "monthlyLimit": 980,
   "dailyLimit": 980,
   "accounts": {
@@ -27,19 +27,19 @@
     "3": {
       "envName": "SERPAPI_API_KEY_3",
       "monthUsed": 245,
-      "dayUsed": 220,
+      "dayUsed": 0,
       "monthlyLimit": 245,
       "dailyLimit": 245,
       "updatedAt": "2026-12-08T14:36:23.619Z"
     },
     "4": {
       "envName": "SERPAPI_API_KEY_4",
-      "monthUsed": 197,
-      "dayUsed": 197,
+      "monthUsed": 203,
+      "dayUsed": 6,
       "monthlyLimit": 245,
       "dailyLimit": 245,
-      "updatedAt": "2026-12-08T14:49:35.132Z"
+      "updatedAt": "2026-12-09T00:59:12.685Z"
     }
   },
-  "updatedAt": "2026-12-08T14:49:46.181Z"
+  "updatedAt": "2026-12-09T00:59:15.991Z"
 }

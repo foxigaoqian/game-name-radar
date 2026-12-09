@@ -1,43 +1,42 @@
 {
-  "generatedAt": "2026-12-08T14:22:25.777Z",
+  "generatedAt": "2026-12-09T00:58:57.261Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2223,
+  "pendingSeo": 2214,
   "channelCounts": {
-    "pending": 734,
-    "wiki": 16,
-    "online": 1473
+    "pending": 733,
+    "wiki": 15,
+    "online": 1466
   },
   "fastClassCounts": {
-    "pending:pending": 734,
-    "wiki:pending": 16,
-    "online:pending": 1473
+    "pending:pending": 733,
+    "wiki:pending": 15,
+    "online:pending": 1466
   },
   "strategicCounts": {
-    "pending:0": 732,
+    "pending:0": 731,
     "wiki:0": 4,
     "online:3": 7,
     "online:2": 622,
-    "online:1": 844,
-    "wiki:2": 2,
-    "wiki:1": 10,
+    "wiki:1": 11,
+    "online:1": 837,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1424
+      "count": 1417
     },
     {
       "id": "itch-newest-web",
-      "count": 1407
+      "count": 1400
     },
     {
       "id": "itch-new-feed",
-      "count": 1352
+      "count": 1345
     },
     {
       "id": "trends-rising-7d",
-      "count": 636
+      "count": 637
     },
     {
       "id": "itch-new-popular-web",
@@ -49,15 +48,15 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 485
+      "count": 486
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 304
+      "count": 305
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 261
+      "count": 262
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -77,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 44
+      "count": 43
     },
     {
       "id": "steam-new",
-      "count": 44
+      "count": 43
     },
     {
       "id": "newgrounds-latest",
@@ -109,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 22
+      "count": 20
     },
     {
       "id": "y8-new",
@@ -389,25 +388,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "封邨 Fung Wan",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -752,6 +732,25 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "封邨 Fung Wan",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {

@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-08T14:22:30.153Z",
+  "checkedAt": "2026-12-09T00:59:01.896Z",
   "accountApiConsumesSearchCredits": false,
   "configuredKeys": 4,
   "workingKeys": 4,
   "uniqueAccountCount": 4,
   "duplicateKeyGroups": [],
-  "totalIndependentSearchesLeft": 482,
+  "totalIndependentSearchesLeft": 78,
   "accounts": [
     {
       "accountFingerprint": "5dfaa092f348",
@@ -36,8 +36,8 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 34,
-      "totalSearchesLeft": 216,
+      "thisMonthUsage": 242,
+      "totalSearchesLeft": 8,
       "renewalDate": "2026-12-29"
     },
     {
@@ -47,8 +47,8 @@
       ],
       "planName": "Free Plan",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "totalSearchesLeft": 250,
+      "thisMonthUsage": 196,
+      "totalSearchesLeft": 54,
       "renewalDate": "2026-12-29"
     }
   ],
@@ -69,7 +69,7 @@
       "planSearchesLeft": 6,
       "totalSearchesLeft": 6,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-12-08T14:22:30.013Z",
+      "checkedAt": "2026-12-09T00:59:01.681Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -89,7 +89,7 @@
       "planSearchesLeft": 10,
       "totalSearchesLeft": 10,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-12-08T14:22:30.057Z",
+      "checkedAt": "2026-12-09T00:59:01.757Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -105,11 +105,11 @@
       "planMonthlyPrice": 0,
       "renewalDate": "2026-12-29",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 34,
-      "planSearchesLeft": 216,
-      "totalSearchesLeft": 216,
+      "thisMonthUsage": 242,
+      "planSearchesLeft": 8,
+      "totalSearchesLeft": 8,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-12-08T14:22:30.109Z",
+      "checkedAt": "2026-12-09T00:59:01.825Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -125,11 +125,11 @@
       "planMonthlyPrice": 0,
       "renewalDate": "2026-12-29",
       "searchesPerMonth": 250,
-      "thisMonthUsage": 0,
-      "planSearchesLeft": 250,
-      "totalSearchesLeft": 250,
+      "thisMonthUsage": 196,
+      "planSearchesLeft": 54,
+      "totalSearchesLeft": 54,
       "rateLimitPerHour": 250,
-      "checkedAt": "2026-12-08T14:22:30.153Z",
+      "checkedAt": "2026-12-09T00:59:01.895Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
