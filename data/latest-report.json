@@ -1,9 +1,9 @@
 {
-  "scannedAt": "2026-12-10T03:42:38.290Z",
+  "scannedAt": "2026-12-10T18:56:41.513Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 278,
+  "totalAdded": 316,
   "sources": [
     {
       "ok": true,
@@ -17,14 +17,14 @@
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 22
+      "added": 16
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
@@ -38,28 +38,28 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 1
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 41
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 50
     },
     {
       "ok": true,
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
@@ -73,21 +73,21 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 1
+      "added": 17
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 0
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 43
+      "added": 49
     },
     {
       "ok": false,
@@ -100,86 +100,86 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 1
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 8,
-      "added": 3
+      "total": 5,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 13,
-      "added": 5
+      "total": 14,
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 8,
+      "total": 12,
       "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 16,
+      "total": 20,
       "added": 9
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 10,
-      "added": 5
+      "total": 12,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 15,
-      "added": 8
+      "total": 18,
+      "added": 10
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 380,
-  "fastWatchCount": 218,
+  "fastPassedCount": 381,
+  "fastWatchCount": 219,
   "fastRejectedCount": 184,
   "youtubeEnabled": true,
   "youtubeConfigured": true,
   "youtubeVerified": 0,
   "youtubeErrors": 10,
-  "trendsVerified": 4,
+  "trendsVerified": 8,
   "trendErrors": 1,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 658,
-  "trendEligibleCount": 305,
-  "trendPendingCount": 303,
-  "trendValidatedCount": 442,
-  "risingCount": 3,
+  "seoPassedCount": 660,
+  "trendEligibleCount": 306,
+  "trendPendingCount": 305,
+  "trendValidatedCount": 448,
+  "risingCount": 4,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 531,
-    "reject": 1,
-    "pending": 2466,
+    "watch": 535,
+    "reject": 3,
+    "pending": 2460,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 442
+    "serpapi": 448
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
@@ -194,7 +194,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-10T03:42:37.499Z",
+    "checkedAt": "2026-12-10T18:56:40.198Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -212,7 +212,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 438,
+    "evidence-fallback": 444,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -243,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1918,
-    "wiki": 249,
-    "pending": 833
+    "online": 1907,
+    "wiki": 258,
+    "pending": 835
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 243
+    "weak": 252
   },
   "serperVerification": {
     "rushMode": true,
@@ -275,34 +275,38 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-10T03:43:10.203Z"
+    "ranAt": "2026-12-10T18:57:07.644Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 2218,
-    "eligibleCount": 4,
-    "queueSize": 4,
-    "verified": 4,
+    "pendingCount": 2216,
+    "eligibleCount": 8,
+    "queueSize": 8,
+    "verified": 8,
     "channelVerified": {
-      "online": 1,
-      "wiki": 3,
+      "online": 0,
+      "wiki": 8,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 1,
-      "watch": 2,
-      "weak": 1,
+      "watch": 4,
+      "weak": 3,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Spear King",
-      "Abyssal Lapidary",
-      "Don't Fret",
-      "Blood of Rome"
+      "Drunken Goddess Reflux",
+      "Wish Upon A Llama",
+      "Inn Over Your Head",
+      "shatAAAAp!",
+      "A Wasteland Full of Cats",
+      "Caves of Qud: Diaspora",
+      "Put Out The Sun",
+      "HavenCraft"
     ],
-    "ranAt": "2026-12-10T03:43:10.855Z"
+    "ranAt": "2026-12-10T18:57:08.544Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -326,16 +330,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-10T03:43:13.416Z"
+    "ranAt": "2026-12-10T18:57:11.497Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-10T03:43:13.748Z",
+    "checkedAt": "2026-12-10T18:57:11.693Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
     "uniqueAccountCount": 4,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 66,
+    "totalIndependentSearchesLeft": 62,
     "accounts": [
       {
         "accountFingerprint": "5dfaa092f348",
@@ -377,8 +381,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 208,
-        "totalSearchesLeft": 42,
+        "thisMonthUsage": 212,
+        "totalSearchesLeft": 38,
         "renewalDate": "2026-12-29"
       }
     ],
@@ -399,7 +403,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T03:43:13.584Z",
+        "checkedAt": "2026-12-10T18:57:11.639Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -419,7 +423,7 @@
         "planSearchesLeft": 10,
         "totalSearchesLeft": 10,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T03:43:13.638Z",
+        "checkedAt": "2026-12-10T18:57:11.656Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -439,7 +443,7 @@
         "planSearchesLeft": 8,
         "totalSearchesLeft": 8,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T03:43:13.699Z",
+        "checkedAt": "2026-12-10T18:57:11.677Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -455,11 +459,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-29",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 208,
-        "planSearchesLeft": 42,
-        "totalSearchesLeft": 42,
+        "thisMonthUsage": 212,
+        "planSearchesLeft": 38,
+        "totalSearchesLeft": 38,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T03:43:13.747Z",
+        "checkedAt": "2026-12-10T18:57:11.693Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -479,8 +483,8 @@
       "recommended": 0
     },
     "wiki": {
-      "validated": 81,
-      "rising": 2,
+      "validated": 87,
+      "rising": 3,
       "recommended": 0
     },
     "pending": {
@@ -492,19 +496,19 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 4,
-    "remainingAtStart": 35,
-    "queueSize": 5,
-    "verified": 4,
+    "remainingAtStart": 30,
+    "queueSize": 9,
+    "verified": 8,
     "errors": 1,
     "quotaStopped": false,
     "tierCounts": {
       "strong": 1,
-      "secondary": 2,
-      "strategic": 1
+      "secondary": 4,
+      "strategic": 3
     },
     "channelVerified": {
-      "online": 1,
-      "wiki": 3,
+      "online": 0,
+      "wiki": 8,
       "pending": 0
     },
     "pendingByTier": {
@@ -517,10 +521,14 @@
       "wiki": 0
     },
     "verifiedNames": [
-      "Spear King",
-      "Abyssal Lapidary",
-      "Don't Fret",
-      "Blood of Rome"
+      "Drunken Goddess Reflux",
+      "Wish Upon A Llama",
+      "Inn Over Your Head",
+      "shatAAAAp!",
+      "Caves of Qud: Diaspora",
+      "A Wasteland Full of Cats",
+      "Put Out The Sun",
+      "HavenCraft"
     ],
     "caps": {
       "online": 999,
@@ -572,26 +580,26 @@
         "envName": "SERPAPI_API_KEY_4",
         "ok": true,
         "error": null,
-        "verified": 4,
+        "verified": 8,
         "channelVerified": {
-          "online": 1,
-          "wiki": 3,
+          "online": 0,
+          "wiki": 8,
           "pending": 0
         },
         "errors": 1,
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-10T03:43:30.298Z"
+    "ranAt": "2026-12-10T18:57:41.458Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 4,
     "month": "2026-12",
-    "monthUsed": 950,
+    "monthUsed": 959,
     "day": "2026-12-10",
-    "dayUsed": 5,
+    "dayUsed": 14,
     "monthlyLimit": 980,
     "dailyLimit": 980,
     "accounts": {
@@ -621,14 +629,14 @@
       },
       "4": {
         "envName": "SERPAPI_API_KEY_4",
-        "monthUsed": 215,
-        "dayUsed": 5,
+        "monthUsed": 224,
+        "dayUsed": 14,
         "monthlyLimit": 245,
         "dailyLimit": 245,
-        "updatedAt": "2026-12-10T03:43:27.355Z"
+        "updatedAt": "2026-12-10T18:57:37.300Z"
       }
     },
-    "updatedAt": "2026-12-10T03:43:30.374Z"
+    "updatedAt": "2026-12-10T18:57:41.505Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
@@ -671,6 +679,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-10T03:43:30.791Z"
+    "ranAt": "2026-12-10T18:57:42.151Z"
   }
 }
