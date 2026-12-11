@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-10T18:57:08.008Z",
+  "generatedAt": "2026-12-11T09:43:13.000Z",
   "totalCandidates": 3000,
   "pendingSeo": 2216,
   "channelCounts": {
-    "wiki": 25,
-    "pending": 736,
-    "online": 1455
+    "pending": 768,
+    "wiki": 20,
+    "online": 1428
   },
   "fastClassCounts": {
-    "wiki:pending": 25,
-    "pending:pending": 736,
-    "online:pending": 1455
+    "pending:pending": 768,
+    "wiki:pending": 20,
+    "online:pending": 1428
   },
   "strategicCounts": {
-    "wiki:1": 21,
-    "pending:0": 734,
+    "pending:0": 766,
     "wiki:0": 4,
-    "online:3": 7,
-    "online:2": 621,
-    "online:1": 827,
+    "online:3": 8,
+    "online:2": 620,
+    "online:1": 800,
+    "wiki:1": 16,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1407
+      "count": 1380
     },
     {
       "id": "itch-newest-web",
-      "count": 1390
+      "count": 1363
     },
     {
       "id": "itch-new-feed",
-      "count": 1335
+      "count": 1308
     },
     {
       "id": "trends-rising-7d",
-      "count": 640
+      "count": 668
     },
     {
       "id": "itch-new-popular-web",
@@ -48,23 +48,23 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 488
+      "count": 501
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 307
+      "count": 321
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 263
+      "count": 265
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 233
+      "count": 248
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 140
+      "count": 151
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -83,10 +83,6 @@
       "count": 42
     },
     {
-      "id": "steam-popular-new",
-      "count": 31
-    },
-    {
       "id": "newgrounds-latest",
       "count": 30
     },
@@ -103,12 +99,16 @@
       "count": 27
     },
     {
+      "id": "steam-popular-new",
+      "count": 26
+    },
+    {
       "id": "itch-featured-feed",
-      "count": 23
+      "count": 24
     },
     {
       "id": "itch-featured",
-      "count": 23
+      "count": 24
     },
     {
       "id": "y8-new",
@@ -132,6 +132,27 @@
     }
   ],
   "samples": [
+    {
+      "name": "Midas Crutch",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 3,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "itch-featured-feed",
+        "itch-featured"
+      ]
+    },
     {
       "name": "Sploob",
       "channel": "online",
@@ -275,6 +296,29 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "orbital",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 9,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-7d-indie-game",
+        "trends-rising-7d",
+        "trends-rising-30d-indie-game",
+        "trends-rising-30d"
       ]
     },
     {
@@ -1082,44 +1126,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "smoke and mirrors tester",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Debug the Monolith",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [

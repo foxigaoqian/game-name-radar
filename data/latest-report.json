@@ -1,44 +1,44 @@
 {
-  "scannedAt": "2026-12-10T18:56:41.513Z",
+  "scannedAt": "2026-12-11T09:42:47.012Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 316,
+  "totalAdded": 356,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 16
+      "added": 13
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 36
+      "added": 34
     },
     {
       "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
       "total": 10,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 3
+      "added": 21
     },
     {
       "ok": true,
@@ -52,7 +52,7 @@
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 50
+      "added": 49
     },
     {
       "ok": true,
@@ -73,21 +73,21 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 17
+      "added": 15
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
-      "total": 140,
-      "added": 2
+      "total": 141,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 49
+      "added": 50
     },
     {
       "ok": false,
@@ -100,62 +100,62 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 81,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 5,
-      "added": 2
+      "total": 6,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
       "total": 14,
-      "added": 6
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 12,
-      "added": 7
+      "total": 21,
+      "added": 20
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 20,
-      "added": 9
+      "total": 21,
+      "added": 18
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 12,
-      "added": 4
+      "total": 24,
+      "added": 17
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 18,
-      "added": 10
+      "total": 13,
+      "added": 5
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 381,
-  "fastWatchCount": 219,
+  "fastPassedCount": 382,
+  "fastWatchCount": 218,
   "fastRejectedCount": 184,
   "youtubeEnabled": true,
   "youtubeConfigured": true,
   "youtubeVerified": 0,
   "youtubeErrors": 10,
-  "trendsVerified": 8,
+  "trendsVerified": 15,
   "trendErrors": 1,
   "trendBatchRan": true,
   "trendQueueSize": 0,
@@ -163,30 +163,30 @@
   "seoModelVersion": 5,
   "trendModelVersion": 4,
   "seoPassedCount": 660,
-  "trendEligibleCount": 306,
-  "trendPendingCount": 305,
-  "trendValidatedCount": 448,
-  "risingCount": 4,
+  "trendEligibleCount": 307,
+  "trendPendingCount": 306,
+  "trendValidatedCount": 446,
+  "risingCount": 6,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
-    "page": 2,
+    "page": 1,
     "watch": 535,
-    "reject": 3,
-    "pending": 2460,
+    "reject": 2,
+    "pending": 2462,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 448
+    "serpapi": 446
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
     "enabled": true,
     "month": "2026-12",
     "monthUsed": 245,
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
@@ -194,7 +194,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-10T18:56:40.198Z",
+    "checkedAt": "2026-12-11T09:42:46.000Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -212,7 +212,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 444,
+    "evidence-fallback": 442,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -231,7 +231,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-10",
+    "day": "2026-12-11",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -243,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1907,
-    "wiki": 258,
-    "pending": 835
+    "online": 1880,
+    "wiki": 253,
+    "pending": 867
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 5,
-    "weak": 252
+    "weak": 247
   },
   "serperVerification": {
     "rushMode": true,
@@ -275,38 +275,36 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-10T18:57:07.644Z"
+    "ranAt": "2026-12-11T09:43:12.689Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
     "pendingCount": 2216,
-    "eligibleCount": 8,
-    "queueSize": 8,
-    "verified": 8,
+    "eligibleCount": 6,
+    "queueSize": 6,
+    "verified": 6,
     "channelVerified": {
-      "online": 0,
-      "wiki": 8,
+      "online": 1,
+      "wiki": 5,
       "pending": 0
     },
     "fastRecalculated": {
       "pass": 1,
       "watch": 4,
-      "weak": 3,
+      "weak": 1,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Drunken Goddess Reflux",
-      "Wish Upon A Llama",
-      "Inn Over Your Head",
-      "shatAAAAp!",
-      "A Wasteland Full of Cats",
-      "Caves of Qud: Diaspora",
-      "Put Out The Sun",
-      "HavenCraft"
+      "orbital",
+      "Citystate Metropolis",
+      "Meltdown Crew",
+      "One Billion Ducks",
+      "STAGE TOUR",
+      "MAR: Millions Are Rising"
     ],
-    "ranAt": "2026-12-10T18:57:08.544Z"
+    "ranAt": "2026-12-11T09:43:13.456Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -330,16 +328,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-10T18:57:11.497Z"
+    "ranAt": "2026-12-11T09:43:15.940Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-10T18:57:11.693Z",
+    "checkedAt": "2026-12-11T09:43:16.204Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
     "uniqueAccountCount": 4,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 62,
+    "totalIndependentSearchesLeft": 54,
     "accounts": [
       {
         "accountFingerprint": "5dfaa092f348",
@@ -381,8 +379,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 212,
-        "totalSearchesLeft": 38,
+        "thisMonthUsage": 220,
+        "totalSearchesLeft": 30,
         "renewalDate": "2026-12-29"
       }
     ],
@@ -403,7 +401,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T18:57:11.639Z",
+        "checkedAt": "2026-12-11T09:43:16.117Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -423,7 +421,7 @@
         "planSearchesLeft": 10,
         "totalSearchesLeft": 10,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T18:57:11.656Z",
+        "checkedAt": "2026-12-11T09:43:16.139Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -443,7 +441,7 @@
         "planSearchesLeft": 8,
         "totalSearchesLeft": 8,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T18:57:11.677Z",
+        "checkedAt": "2026-12-11T09:43:16.158Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -459,11 +457,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2026-12-29",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 212,
-        "planSearchesLeft": 38,
-        "totalSearchesLeft": 38,
+        "thisMonthUsage": 220,
+        "planSearchesLeft": 30,
+        "totalSearchesLeft": 30,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-10T18:57:11.693Z",
+        "checkedAt": "2026-12-11T09:43:16.204Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -478,13 +476,13 @@
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 360,
+      "validated": 361,
       "rising": 0,
       "recommended": 0
     },
     "wiki": {
-      "validated": 87,
-      "rising": 3,
+      "validated": 84,
+      "rising": 5,
       "recommended": 0
     },
     "pending": {
@@ -496,18 +494,18 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 4,
-    "remainingAtStart": 30,
-    "queueSize": 9,
-    "verified": 8,
+    "remainingAtStart": 21,
+    "queueSize": 16,
+    "verified": 15,
     "errors": 1,
     "quotaStopped": false,
     "tierCounts": {
-      "strong": 1,
+      "strong": 9,
       "secondary": 4,
-      "strategic": 3
+      "strategic": 2
     },
     "channelVerified": {
-      "online": 0,
+      "online": 7,
       "wiki": 8,
       "pending": 0
     },
@@ -521,14 +519,21 @@
       "wiki": 0
     },
     "verifiedNames": [
+      "Obby: +1 Laser to Break Walls",
+      "Obby: +1 Digging Power per Click",
+      "orbital",
       "Drunken Goddess Reflux",
-      "Wish Upon A Llama",
-      "Inn Over Your Head",
-      "shatAAAAp!",
-      "Caves of Qud: Diaspora",
-      "A Wasteland Full of Cats",
-      "Put Out The Sun",
-      "HavenCraft"
+      "Phantom Blade Zero",
+      "gta vi",
+      "Wheee",
+      "hollow knight silksong",
+      "sidequest",
+      "Citystate Metropolis",
+      "Meltdown Crew",
+      "One Billion Ducks",
+      "STAGE TOUR",
+      "MAR: Millions Are Rising",
+      "The Crust"
     ],
     "caps": {
       "online": 999,
@@ -580,9 +585,9 @@
         "envName": "SERPAPI_API_KEY_4",
         "ok": true,
         "error": null,
-        "verified": 8,
+        "verified": 15,
         "channelVerified": {
-          "online": 0,
+          "online": 7,
           "wiki": 8,
           "pending": 0
         },
@@ -590,16 +595,16 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-10T18:57:41.458Z"
+    "ranAt": "2026-12-11T09:43:56.739Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 4,
     "month": "2026-12",
-    "monthUsed": 959,
-    "day": "2026-12-10",
-    "dayUsed": 14,
+    "monthUsed": 975,
+    "day": "2026-12-11",
+    "dayUsed": 16,
     "monthlyLimit": 980,
     "dailyLimit": 980,
     "accounts": {
@@ -629,14 +634,14 @@
       },
       "4": {
         "envName": "SERPAPI_API_KEY_4",
-        "monthUsed": 224,
-        "dayUsed": 14,
+        "monthUsed": 240,
+        "dayUsed": 16,
         "monthlyLimit": 245,
         "dailyLimit": 245,
-        "updatedAt": "2026-12-10T18:57:37.300Z"
+        "updatedAt": "2026-12-11T09:43:54.389Z"
       }
     },
-    "updatedAt": "2026-12-10T18:57:41.505Z"
+    "updatedAt": "2026-12-11T09:43:56.836Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
@@ -679,6 +684,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-10T18:57:42.151Z"
+    "ranAt": "2026-12-11T09:43:57.379Z"
   }
 }
