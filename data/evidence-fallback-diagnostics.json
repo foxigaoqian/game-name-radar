@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-12T02:51:52.910Z",
+  "generatedAt": "2026-12-12T18:08:03.011Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2215,
+  "pendingSeo": 2209,
   "channelCounts": {
-    "pending": 783,
-    "wiki": 19,
-    "online": 1413
+    "pending": 784,
+    "wiki": 16,
+    "online": 1409
   },
   "fastClassCounts": {
-    "pending:pending": 783,
-    "wiki:pending": 19,
-    "online:pending": 1413
+    "pending:pending": 784,
+    "wiki:pending": 16,
+    "online:pending": 1409
   },
   "strategicCounts": {
-    "pending:0": 781,
+    "pending:0": 782,
     "wiki:0": 4,
     "online:3": 8,
     "online:2": 619,
-    "online:1": 786,
-    "wiki:1": 15,
+    "online:1": 782,
+    "wiki:1": 12,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1365
+      "count": 1361
     },
     {
       "id": "itch-newest-web",
-      "count": 1348
+      "count": 1344
     },
     {
       "id": "itch-new-feed",
-      "count": 1293
+      "count": 1289
     },
     {
       "id": "trends-rising-7d",
-      "count": 683
+      "count": 685
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 503
+      "count": 506
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,15 +56,15 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 266
+      "count": 268
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 259
+      "count": 261
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 152
+      "count": 154
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -99,16 +99,16 @@
       "count": 27
     },
     {
-      "id": "steam-popular-new",
-      "count": 25
-    },
-    {
       "id": "itch-featured-feed",
       "count": 24
     },
     {
       "id": "itch-featured",
       "count": 24
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 22
     },
     {
       "id": "y8-new",
