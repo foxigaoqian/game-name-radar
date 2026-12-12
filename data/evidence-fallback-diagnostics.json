@@ -1,70 +1,70 @@
 {
-  "generatedAt": "2026-12-11T09:43:13.000Z",
+  "generatedAt": "2026-12-12T02:51:52.910Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2216,
+  "pendingSeo": 2215,
   "channelCounts": {
-    "pending": 768,
-    "wiki": 20,
-    "online": 1428
+    "pending": 783,
+    "wiki": 19,
+    "online": 1413
   },
   "fastClassCounts": {
-    "pending:pending": 768,
-    "wiki:pending": 20,
-    "online:pending": 1428
+    "pending:pending": 783,
+    "wiki:pending": 19,
+    "online:pending": 1413
   },
   "strategicCounts": {
-    "pending:0": 766,
+    "pending:0": 781,
     "wiki:0": 4,
     "online:3": 8,
-    "online:2": 620,
-    "online:1": 800,
-    "wiki:1": 16,
+    "online:2": 619,
+    "online:1": 786,
+    "wiki:1": 15,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1380
+      "count": 1365
     },
     {
       "id": "itch-newest-web",
-      "count": 1363
+      "count": 1348
     },
     {
       "id": "itch-new-feed",
-      "count": 1308
+      "count": 1293
     },
     {
       "id": "trends-rising-7d",
-      "count": 668
+      "count": 683
     },
     {
       "id": "itch-new-popular-web",
-      "count": 608
+      "count": 607
     },
     {
       "id": "itch-popular",
-      "count": 608
+      "count": 607
     },
     {
       "id": "trends-rising-30d",
-      "count": 501
+      "count": 503
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 321
+      "count": 327
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 265
+      "count": 266
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 248
+      "count": 259
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 151
+      "count": 152
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -76,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 42
+      "count": 44
     },
     {
       "id": "steam-new",
-      "count": 42
+      "count": 44
     },
     {
       "id": "newgrounds-latest",
@@ -100,7 +100,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 26
+      "count": 25
     },
     {
       "id": "itch-featured-feed",
@@ -299,29 +299,6 @@
       ]
     },
     {
-      "name": "orbital",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 9,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "trends-rising-7d-indie-game",
-        "trends-rising-7d",
-        "trends-rising-30d-indie-game",
-        "trends-rising-30d"
-      ]
-    },
-    {
       "name": "A Thousand Cloys",
       "channel": "online",
       "fastClass": "pending",
@@ -421,6 +398,27 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "HordeFall",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 18,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "steam-latest-indie",
+        "steam-new"
       ]
     },
     {
