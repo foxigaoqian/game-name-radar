@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2026-12-17T16:05:02.426Z",
+  "generatedAt": "2026-12-17T20:33:53.248Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2187,
+  "pendingSeo": 2186,
   "channelCounts": {
-    "pending": 804,
-    "wiki": 6,
-    "online": 1377
+    "pending": 805,
+    "wiki": 8,
+    "online": 1373
   },
   "fastClassCounts": {
-    "pending:pending": 804,
-    "wiki:pending": 6,
-    "online:pending": 1377
+    "pending:pending": 805,
+    "wiki:pending": 8,
+    "online:pending": 1373
   },
   "strategicCounts": {
-    "pending:0": 799,
+    "pending:0": 801,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 620,
-    "online:1": 749,
-    "wiki:1": 1,
-    "pending:1": 5
+    "online:1": 745,
+    "wiki:2": 1,
+    "wiki:1": 2,
+    "pending:1": 4
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1329
+      "count": 1325
     },
     {
       "id": "itch-newest-web",
-      "count": 1312
+      "count": 1308
     },
     {
       "id": "itch-new-feed",
-      "count": 1257
+      "count": 1253
     },
     {
       "id": "trends-rising-7d",
-      "count": 702
+      "count": 704
     },
     {
       "id": "itch-new-popular-web",
@@ -48,19 +49,19 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 515
+      "count": 517
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 330
+      "count": 331
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 269
+      "count": 270
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 267
+      "count": 269
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -76,11 +77,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 45
+      "count": 46
     },
     {
       "id": "steam-new",
-      "count": 45
+      "count": 46
     },
     {
       "id": "newgrounds-latest",
@@ -91,14 +92,6 @@
       "count": 30
     },
     {
-      "id": "itch-featured-feed",
-      "count": 27
-    },
-    {
-      "id": "itch-featured",
-      "count": 27
-    },
-    {
       "id": "newgrounds-daily-top",
       "count": 27
     },
@@ -107,8 +100,16 @@
       "count": 27
     },
     {
+      "id": "itch-featured-feed",
+      "count": 26
+    },
+    {
+      "id": "itch-featured",
+      "count": 26
+    },
+    {
       "id": "steam-popular-new",
-      "count": 11
+      "count": 13
     },
     {
       "id": "y8-new",
