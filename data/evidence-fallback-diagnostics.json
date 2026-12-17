@@ -1,43 +1,42 @@
 {
-  "generatedAt": "2026-12-17T09:46:04.085Z",
+  "generatedAt": "2026-12-17T16:05:02.426Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2188,
+  "pendingSeo": 2187,
   "channelCounts": {
-    "pending": 802,
-    "wiki": 7,
-    "online": 1379
+    "pending": 804,
+    "wiki": 6,
+    "online": 1377
   },
   "fastClassCounts": {
-    "pending:pending": 802,
-    "wiki:pending": 7,
-    "online:pending": 1379
+    "pending:pending": 804,
+    "wiki:pending": 6,
+    "online:pending": 1377
   },
   "strategicCounts": {
-    "pending:0": 798,
+    "pending:0": 799,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 619,
-    "online:1": 752,
-    "wiki:2": 1,
+    "online:2": 620,
+    "online:1": 749,
     "wiki:1": 1,
-    "pending:1": 4
+    "pending:1": 5
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1331
+      "count": 1329
     },
     {
       "id": "itch-newest-web",
-      "count": 1314
+      "count": 1312
     },
     {
       "id": "itch-new-feed",
-      "count": 1259
+      "count": 1257
     },
     {
       "id": "trends-rising-7d",
-      "count": 701
+      "count": 702
     },
     {
       "id": "itch-new-popular-web",
@@ -53,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 329
+      "count": 330
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -77,11 +76,11 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 46
+      "count": 45
     },
     {
       "id": "steam-new",
-      "count": 46
+      "count": 45
     },
     {
       "id": "newgrounds-latest",
@@ -92,6 +91,14 @@
       "count": 30
     },
     {
+      "id": "itch-featured-feed",
+      "count": 27
+    },
+    {
+      "id": "itch-featured",
+      "count": 27
+    },
+    {
       "id": "newgrounds-daily-top",
       "count": 27
     },
@@ -100,23 +107,15 @@
       "count": 27
     },
     {
-      "id": "itch-featured-feed",
-      "count": 26
-    },
-    {
-      "id": "itch-featured",
-      "count": 26
-    },
-    {
       "id": "steam-popular-new",
-      "count": 12
-    },
-    {
-      "id": "steam-top-wishlist",
-      "count": 6
+      "count": 11
     },
     {
       "id": "y8-new",
+      "count": 7
+    },
+    {
+      "id": "steam-top-wishlist",
       "count": 6
     },
     {
