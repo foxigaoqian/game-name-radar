@@ -1,42 +1,42 @@
 {
-  "generatedAt": "2026-12-19T11:01:00.079Z",
+  "generatedAt": "2026-12-19T15:54:07.143Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2180,
+  "pendingSeo": 2179,
   "channelCounts": {
-    "pending": 808,
+    "pending": 810,
     "wiki": 7,
-    "online": 1365
+    "online": 1362
   },
   "fastClassCounts": {
-    "pending:pending": 808,
+    "pending:pending": 810,
     "wiki:pending": 7,
-    "online:pending": 1365
+    "online:pending": 1362
   },
   "strategicCounts": {
-    "pending:0": 806,
+    "pending:0": 808,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 620,
-    "online:1": 737,
+    "online:1": 734,
     "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1316
+      "count": 1314
     },
     {
       "id": "itch-newest-web",
-      "count": 1299
+      "count": 1297
     },
     {
       "id": "itch-new-feed",
-      "count": 1244
+      "count": 1242
     },
     {
       "id": "trends-rising-7d",
-      "count": 709
+      "count": 710
     },
     {
       "id": "itch-new-popular-web",
@@ -48,7 +48,7 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 523
+      "count": 525
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -64,15 +64,15 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 158
+      "count": 159
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 132
+      "count": 133
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 110
+      "count": 111
     },
     {
       "id": "steam-latest-indie",
@@ -84,11 +84,11 @@
     },
     {
       "id": "newgrounds-latest",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-new",
-      "count": 30
+      "count": 31
     },
     {
       "id": "newgrounds-daily-top",
@@ -111,20 +111,20 @@
       "count": 12
     },
     {
-      "id": "y8-new",
-      "count": 7
-    },
-    {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "lagged-new",
-      "count": 4
+      "id": "y8-new",
+      "count": 6
     },
     {
       "id": "poki-new",
       "count": 4
+    },
+    {
+      "id": "lagged-new",
+      "count": 3
     },
     {
       "id": "crazygames-new",
