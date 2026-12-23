@@ -1,30 +1,30 @@
 {
-  "scannedAt": "2026-12-23T07:51:25.110Z",
+  "scannedAt": "2026-12-23T15:46:54.198Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 207,
+  "totalAdded": 247,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 7
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 34
+      "added": 36
     },
     {
       "ok": true,
@@ -38,14 +38,14 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 4
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 4
+      "added": 25
     },
     {
       "ok": true,
@@ -59,21 +59,21 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 5
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 5
+      "added": 11
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 0
+      "added": 10
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 46
+      "added": 47
     },
     {
       "ok": false,
@@ -100,49 +100,49 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 9,
-      "added": 4
+      "total": 7,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 15,
-      "added": 3
+      "total": 13,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 10,
-      "added": 2
+      "total": 12,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 21,
-      "added": 3
+      "total": 16,
+      "added": 8
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 14,
+      "total": 8,
       "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 13,
-      "added": 3
+      "total": 7,
+      "added": 5
     }
   ],
   "seoVerified": 0,
@@ -172,9 +172,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 541,
+    "watch": 543,
     "reject": 0,
-    "pending": 2457,
+    "pending": 2455,
     "error": 0
   },
   "trendProvider": "serpapi+searchapi",
@@ -195,7 +195,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-23T07:51:24.025Z",
+    "checkedAt": "2026-12-23T15:46:52.973Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -213,7 +213,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 477,
+    "evidence-fallback": 479,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -244,9 +244,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1796,
+    "online": 1797,
     "wiki": 270,
-    "pending": 934
+    "pending": 933
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -276,29 +276,32 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-23T07:51:55.109Z"
+    "ranAt": "2026-12-23T15:47:19.187Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
     "pendingCount": 2175,
-    "eligibleCount": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "eligibleCount": 2,
+    "queueSize": 2,
+    "verified": 2,
     "channelVerified": {
-      "online": 0,
+      "online": 2,
       "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 0,
+      "pass": 2,
       "watch": 0,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [],
-    "ranAt": "2026-12-23T07:51:55.799Z"
+    "verifiedNames": [
+      "snake",
+      "Santa Clicker"
+    ],
+    "ranAt": "2026-12-23T15:47:19.871Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -322,10 +325,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-23T07:51:57.991Z"
+    "ranAt": "2026-12-23T15:47:22.149Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-23T07:51:58.505Z",
+    "checkedAt": "2026-12-23T15:47:22.295Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
@@ -395,7 +398,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-23T07:51:58.179Z",
+        "checkedAt": "2026-12-23T15:47:22.253Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -415,7 +418,7 @@
         "planSearchesLeft": 10,
         "totalSearchesLeft": 10,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-23T07:51:58.285Z",
+        "checkedAt": "2026-12-23T15:47:22.267Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -435,7 +438,7 @@
         "planSearchesLeft": 8,
         "totalSearchesLeft": 8,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-23T07:51:58.398Z",
+        "checkedAt": "2026-12-23T15:47:22.279Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -455,7 +458,7 @@
         "planSearchesLeft": 11,
         "totalSearchesLeft": 11,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-23T07:51:58.505Z",
+        "checkedAt": "2026-12-23T15:47:22.295Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -504,12 +507,12 @@
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 266,
+      "strong": 268,
       "secondary": 151,
       "strategic": 21
     },
     "pendingByChannel": {
-      "online": 369,
+      "online": 371,
       "wiki": 69
     },
     "verifiedNames": [],
@@ -573,7 +576,7 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-23T07:52:00.366Z"
+    "ranAt": "2026-12-23T15:47:24.217Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
@@ -619,14 +622,14 @@
         "updatedAt": "2026-12-12T02:52:17.822Z"
       }
     },
-    "updatedAt": "2026-12-23T07:52:00.409Z"
+    "updatedAt": "2026-12-23T15:47:24.252Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
     "enabled": true,
     "totalUsed": 89,
     "totalLimit": 95,
-    "updatedAt": "2026-12-23T07:52:00.805Z",
+    "updatedAt": "2026-12-23T15:47:24.650Z",
     "lastError": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
   },
   "searchApiTrendsVerification": {
@@ -652,11 +655,11 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 369,
+      "online": 371,
       "wiki": 69
     },
     "pendingByTier": {
-      "strong": 266,
+      "strong": 268,
       "secondary": 151,
       "strategic": 21
     },
@@ -667,6 +670,6 @@
         "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
       }
     ],
-    "ranAt": "2026-12-23T07:52:01.051Z"
+    "ranAt": "2026-12-23T15:47:24.916Z"
   }
 }
