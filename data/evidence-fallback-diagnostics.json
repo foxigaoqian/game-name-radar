@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-22T20:51:15.445Z",
+  "generatedAt": "2026-12-23T01:23:32.923Z",
   "totalCandidates": 3000,
   "pendingSeo": 2175,
   "channelCounts": {
-    "pending": 833,
-    "wiki": 7,
+    "pending": 834,
+    "wiki": 6,
     "online": 1335
   },
   "fastClassCounts": {
-    "pending:pending": 833,
-    "wiki:pending": 7,
+    "pending:pending": 834,
+    "wiki:pending": 6,
     "online:pending": 1335
   },
   "strategicCounts": {
-    "pending:0": 830,
+    "pending:0": 831,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 619,
-    "online:1": 708,
-    "wiki:1": 2,
+    "online:2": 620,
+    "online:1": 707,
+    "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
@@ -36,15 +36,15 @@
     },
     {
       "id": "trends-rising-7d",
-      "count": 730
+      "count": 731
     },
     {
       "id": "itch-new-popular-web",
-      "count": 607
+      "count": 608
     },
     {
       "id": "itch-popular",
-      "count": 607
+      "count": 608
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 343
+      "count": 344
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 11
     },
     {
       "id": "steam-top-wishlist",
@@ -758,6 +758,25 @@
       ]
     },
     {
+      "name": "Idle Fantasy Shop",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "方块■增量（Block ■ Incremental）",
       "channel": "online",
       "fastClass": "pending",
@@ -1105,25 +1124,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "First Night",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
