@@ -1,62 +1,62 @@
 {
-  "generatedAt": "2026-12-23T01:23:32.923Z",
+  "generatedAt": "2026-12-23T07:51:55.396Z",
   "totalCandidates": 3000,
   "pendingSeo": 2175,
   "channelCounts": {
-    "pending": 834,
+    "pending": 835,
     "wiki": 6,
-    "online": 1335
+    "online": 1334
   },
   "fastClassCounts": {
-    "pending:pending": 834,
+    "pending:pending": 835,
     "wiki:pending": 6,
-    "online:pending": 1335
+    "online:pending": 1334
   },
   "strategicCounts": {
-    "pending:0": 831,
+    "pending:0": 832,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 620,
-    "online:1": 707,
+    "online:2": 621,
+    "online:1": 705,
     "wiki:1": 1,
     "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1289
+      "count": 1288
     },
     {
       "id": "itch-newest-web",
-      "count": 1270
+      "count": 1269
     },
     {
       "id": "itch-new-feed",
-      "count": 1217
+      "count": 1216
     },
     {
       "id": "trends-rising-7d",
-      "count": 731
+      "count": 733
     },
     {
       "id": "itch-new-popular-web",
-      "count": 608
+      "count": 609
     },
     {
       "id": "itch-popular",
-      "count": 608
+      "count": 609
     },
     {
       "id": "trends-rising-30d",
-      "count": 544
+      "count": 545
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 344
+      "count": 345
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 285
+      "count": 286
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 139
+      "count": 140
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -398,6 +398,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Undersong",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1105,25 +1124,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Idle Watt Machine",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
