@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T14:13:24.356Z",
+  "generatedAt": "2026-12-26T18:51:53.443Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2170,
+  "pendingSeo": 2169,
   "channelCounts": {
     "pending": 859,
     "wiki": 6,
-    "online": 1305
+    "online": 1304
   },
   "fastClassCounts": {
     "pending:pending": 859,
     "wiki:pending": 6,
-    "online:pending": 1305
+    "online:pending": 1304
   },
   "strategicCounts": {
     "pending:0": 857,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 622,
+    "online:2": 621,
     "online:1": 675,
     "wiki:1": 1,
     "pending:1": 2
@@ -119,16 +119,16 @@
       "count": 6
     },
     {
-      "id": "lagged-new",
-      "count": 4
-    },
-    {
       "id": "poki-new",
       "count": 4
     },
     {
+      "id": "lagged-new",
+      "count": 3
+    },
+    {
       "id": "crazygames-new",
-      "count": 2
+      "count": 1
     }
   ],
   "samples": [
@@ -398,6 +398,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Ant Colony",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1105,25 +1124,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Dig to the Core",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
