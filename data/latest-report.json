@@ -1,23 +1,23 @@
 {
-  "scannedAt": "2026-12-27T20:39:11.184Z",
+  "scannedAt": "2026-12-28T00:16:54.622Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 245,
+  "totalAdded": 248,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 3
+      "added": 4
     },
     {
       "ok": true,
@@ -38,21 +38,21 @@
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 4
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 34
+      "added": 42
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 50
+      "added": 49
     },
     {
       "ok": true,
@@ -66,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 8
+      "added": 1
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 46
+      "added": 47
     },
     {
       "ok": false,
@@ -106,43 +106,43 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 16,
-      "added": 12
+      "total": 11,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 14,
-      "added": 8
+      "total": 15,
+      "added": 7
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 3,
-      "added": 0
+      "total": 7,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 12,
-      "added": 4
+      "total": 13,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 11,
-      "added": 3
+      "total": 20,
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 9,
-      "added": 1
+      "total": 11,
+      "added": 4
     }
   ],
   "seoVerified": 0,
@@ -172,9 +172,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 2,
-    "watch": 550,
+    "watch": 551,
     "reject": 0,
-    "pending": 2448,
+    "pending": 2447,
     "error": 0
   },
   "trendProvider": "serpapi+searchapi",
@@ -187,7 +187,7 @@
     "enabled": true,
     "month": "2026-12",
     "monthUsed": 245,
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "dayUsed": 0,
     "monthlyLimit": 245,
     "dailyLimit": 245,
@@ -195,7 +195,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-27T20:39:09.674Z",
+    "checkedAt": "2026-12-28T00:16:53.320Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -213,7 +213,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 485,
+    "evidence-fallback": 486,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -232,7 +232,7 @@
   "googleCseUsage": {
     "enabled": false,
     "configuredSlots": 0,
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "totalDayUsed": 0,
     "totalDailyLimit": 0,
     "slots": {},
@@ -276,29 +276,31 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-27T20:39:44.439Z"
+    "ranAt": "2026-12-28T00:17:24.603Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
     "pendingCount": 2167,
-    "eligibleCount": 0,
-    "queueSize": 0,
-    "verified": 0,
+    "eligibleCount": 1,
+    "queueSize": 1,
+    "verified": 1,
     "channelVerified": {
-      "online": 0,
+      "online": 1,
       "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 0,
+      "pass": 1,
       "watch": 0,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [],
-    "ranAt": "2026-12-27T20:39:45.207Z"
+    "verifiedNames": [
+      "K-Pop Hunters Christmas Party"
+    ],
+    "ranAt": "2026-12-28T00:17:25.540Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -322,10 +324,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-27T20:39:48.642Z"
+    "ranAt": "2026-12-28T00:17:28.252Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-27T20:39:49.065Z",
+    "checkedAt": "2026-12-28T00:17:28.466Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
@@ -395,7 +397,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-27T20:39:48.867Z",
+        "checkedAt": "2026-12-28T00:17:28.408Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -415,7 +417,7 @@
         "planSearchesLeft": 10,
         "totalSearchesLeft": 10,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-27T20:39:48.935Z",
+        "checkedAt": "2026-12-28T00:17:28.429Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -435,7 +437,7 @@
         "planSearchesLeft": 8,
         "totalSearchesLeft": 8,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-27T20:39:49.001Z",
+        "checkedAt": "2026-12-28T00:17:28.448Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -455,7 +457,7 @@
         "planSearchesLeft": 11,
         "totalSearchesLeft": 11,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-27T20:39:49.065Z",
+        "checkedAt": "2026-12-28T00:17:28.466Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -504,12 +506,12 @@
       "pending": 0
     },
     "pendingByTier": {
-      "strong": 274,
+      "strong": 275,
       "secondary": 151,
       "strategic": 21
     },
     "pendingByChannel": {
-      "online": 377,
+      "online": 378,
       "wiki": 69
     },
     "verifiedNames": [],
@@ -573,7 +575,7 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-27T20:39:51.273Z"
+    "ranAt": "2026-12-28T00:17:31.133Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
@@ -581,7 +583,7 @@
     "configuredSlots": 4,
     "month": "2026-12",
     "monthUsed": 980,
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "dayUsed": 0,
     "monthlyLimit": 980,
     "dailyLimit": 980,
@@ -619,14 +621,14 @@
         "updatedAt": "2026-12-12T02:52:17.822Z"
       }
     },
-    "updatedAt": "2026-12-27T20:39:51.362Z"
+    "updatedAt": "2026-12-28T00:17:31.183Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
     "enabled": true,
     "totalUsed": 89,
     "totalLimit": 95,
-    "updatedAt": "2026-12-27T20:39:51.847Z",
+    "updatedAt": "2026-12-28T00:17:31.705Z",
     "lastError": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
   },
   "searchApiTrendsVerification": {
@@ -652,11 +654,11 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 377,
+      "online": 378,
       "wiki": 69
     },
     "pendingByTier": {
-      "strong": 274,
+      "strong": 275,
       "secondary": 151,
       "strategic": 21
     },
@@ -667,6 +669,6 @@
         "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
       }
     ],
-    "ranAt": "2026-12-27T20:39:52.184Z"
+    "ranAt": "2026-12-28T00:17:32.078Z"
   }
 }
