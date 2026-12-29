@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-29T16:48:10.235Z",
+  "generatedAt": "2026-12-29T22:42:57.620Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2164,
+  "pendingSeo": 2163,
   "channelCounts": {
-    "pending": 870,
+    "pending": 872,
     "wiki": 6,
-    "online": 1288
+    "online": 1285
   },
   "fastClassCounts": {
-    "pending:pending": 870,
+    "pending:pending": 872,
     "wiki:pending": 6,
-    "online:pending": 1288
+    "online:pending": 1285
   },
   "strategicCounts": {
-    "pending:0": 868,
+    "pending:0": 870,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 621,
-    "online:1": 659,
+    "online:2": 622,
+    "online:1": 655,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1242
+      "count": 1239
     },
     {
       "id": "itch-newest-web",
-      "count": 1222
+      "count": 1219
     },
     {
       "id": "itch-new-feed",
-      "count": 1170
+      "count": 1167
     },
     {
       "id": "trends-rising-7d",
@@ -48,11 +48,11 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 574
+      "count": 575
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 360
+      "count": 359
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -60,11 +60,11 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 282
+      "count": 283
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 164
+      "count": 165
     },
     {
       "id": "trends-rising-7d-itch-io",
@@ -128,7 +128,7 @@
     },
     {
       "id": "crazygames-new",
-      "count": 1
+      "count": 2
     }
   ],
   "samples": [
@@ -419,25 +419,6 @@
         "itch-popular",
         "steam-latest-indie",
         "steam-new"
-      ]
-    },
-    {
-      "name": "Ant Colony",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
       ]
     },
     {
@@ -1124,6 +1105,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Dig to the Core",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
