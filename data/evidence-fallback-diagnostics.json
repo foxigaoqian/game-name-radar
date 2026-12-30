@@ -1,54 +1,54 @@
 {
-  "generatedAt": "2026-12-30T18:03:41.788Z",
+  "generatedAt": "2026-12-30T23:37:23.620Z",
   "totalCandidates": 3000,
   "pendingSeo": 2162,
   "channelCounts": {
-    "pending": 880,
+    "pending": 885,
     "wiki": 6,
-    "online": 1276
+    "online": 1271
   },
   "fastClassCounts": {
-    "pending:pending": 880,
+    "pending:pending": 885,
     "wiki:pending": 6,
-    "online:pending": 1276
+    "online:pending": 1271
   },
   "strategicCounts": {
-    "pending:0": 878,
+    "pending:0": 883,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 621,
-    "online:1": 647,
+    "online:2": 622,
+    "online:1": 641,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1231
+      "count": 1226
     },
     {
       "id": "itch-newest-web",
-      "count": 1211
+      "count": 1206
     },
     {
       "id": "itch-new-feed",
-      "count": 1160
+      "count": 1155
     },
     {
       "id": "trends-rising-7d",
-      "count": 775
+      "count": 777
     },
     {
       "id": "itch-new-popular-web",
-      "count": 609
+      "count": 610
     },
     {
       "id": "itch-popular",
-      "count": 609
+      "count": 610
     },
     {
       "id": "trends-rising-30d",
-      "count": 579
+      "count": 582
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -56,11 +56,11 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 306
+      "count": 309
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 283
+      "count": 285
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -378,6 +378,26 @@
         "itch-new-popular-web",
         "itch-popular",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "CRACK",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 6,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "steam-popular-new",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1105,25 +1125,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Dig to the Core",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
