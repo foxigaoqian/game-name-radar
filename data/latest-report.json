@@ -1,23 +1,23 @@
 {
-  "scannedAt": "2026-12-30T03:00:29.957Z",
+  "scannedAt": "2026-12-30T10:41:55.909Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 237,
+  "totalAdded": 266,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 2
+      "added": 6
     },
     {
       "ok": true,
@@ -59,35 +59,35 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 4
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 0
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 40
+      "added": 38
     },
     {
       "ok": false,
@@ -103,43 +103,45 @@
       "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 14,
+      "added": 6
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 17,
+      "added": 3
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 9,
+      "total": 7,
       "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 19,
-      "added": 9
+      "total": 22,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 16,
-      "added": 7
+      "total": 23,
+      "added": 15
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 14,
+      "total": 16,
       "added": 3
     }
   ],
@@ -193,7 +195,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-30T03:00:28.700Z",
+    "checkedAt": "2026-12-30T10:41:54.847Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -242,9 +244,9 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1759,
+    "online": 1755,
     "wiki": 270,
-    "pending": 971
+    "pending": 975
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
@@ -274,7 +276,7 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2026-12-30T03:01:05.256Z"
+    "ranAt": "2026-12-30T10:42:25.755Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
@@ -296,7 +298,7 @@
       "pending": 0
     },
     "verifiedNames": [],
-    "ranAt": "2026-12-30T03:01:05.989Z"
+    "ranAt": "2026-12-30T10:42:26.435Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -320,10 +322,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-30T03:01:08.040Z"
+    "ranAt": "2026-12-30T10:42:28.394Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-30T03:01:08.581Z",
+    "checkedAt": "2026-12-30T10:42:28.919Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
@@ -393,7 +395,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-30T03:01:08.253Z",
+        "checkedAt": "2026-12-30T10:42:28.596Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -413,7 +415,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-30T03:01:08.357Z",
+        "checkedAt": "2026-12-30T10:42:28.712Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -433,7 +435,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-30T03:01:08.469Z",
+        "checkedAt": "2026-12-30T10:42:28.808Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -453,7 +455,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2026-12-30T03:01:08.580Z",
+        "checkedAt": "2026-12-30T10:42:28.919Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -571,7 +573,7 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2026-12-30T03:01:10.534Z"
+    "ranAt": "2026-12-30T10:42:30.763Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
@@ -617,14 +619,14 @@
         "updatedAt": "2026-12-12T02:52:17.822Z"
       }
     },
-    "updatedAt": "2026-12-30T03:01:10.572Z"
+    "updatedAt": "2026-12-30T10:42:30.800Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
     "enabled": true,
     "totalUsed": 89,
     "totalLimit": 95,
-    "updatedAt": "2026-12-30T03:01:10.981Z",
+    "updatedAt": "2026-12-30T10:42:31.219Z",
     "lastError": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
   },
   "searchApiTrendsVerification": {
@@ -665,6 +667,6 @@
         "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
       }
     ],
-    "ranAt": "2026-12-30T03:01:11.243Z"
+    "ranAt": "2026-12-30T10:42:31.477Z"
   }
 }
