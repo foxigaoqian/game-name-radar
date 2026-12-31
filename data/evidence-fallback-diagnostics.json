@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:37:23.620Z",
+  "generatedAt": "2026-12-31T03:53:50.628Z",
   "totalCandidates": 3000,
   "pendingSeo": 2162,
   "channelCounts": {
@@ -24,7 +24,7 @@
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1226
+      "count": 1225
     },
     {
       "id": "itch-newest-web",
@@ -32,11 +32,11 @@
     },
     {
       "id": "itch-new-feed",
-      "count": 1155
+      "count": 1154
     },
     {
       "id": "trends-rising-7d",
-      "count": 777
+      "count": 778
     },
     {
       "id": "itch-new-popular-web",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 362
+      "count": 363
     },
     {
       "id": "trends-rising-30d-horror-game",
