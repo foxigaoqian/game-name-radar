@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-31T03:53:50.628Z",
+  "generatedAt": "2026-12-31T12:17:32.360Z",
   "totalCandidates": 3000,
   "pendingSeo": 2162,
   "channelCounts": {
-    "pending": 885,
+    "pending": 887,
     "wiki": 6,
-    "online": 1271
+    "online": 1269
   },
   "fastClassCounts": {
-    "pending:pending": 885,
+    "pending:pending": 887,
     "wiki:pending": 6,
-    "online:pending": 1271
+    "online:pending": 1269
   },
   "strategicCounts": {
-    "pending:0": 883,
+    "pending:0": 885,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 622,
-    "online:1": 641,
+    "online:2": 625,
+    "online:1": 636,
     "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1225
+      "count": 1222
     },
     {
       "id": "itch-newest-web",
-      "count": 1206
+      "count": 1203
     },
     {
       "id": "itch-new-feed",
-      "count": 1154
+      "count": 1151
     },
     {
       "id": "trends-rising-7d",
-      "count": 778
+      "count": 781
     },
     {
       "id": "itch-new-popular-web",
-      "count": 610
+      "count": 611
     },
     {
       "id": "itch-popular",
-      "count": 610
+      "count": 611
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 363
+      "count": 364
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -68,7 +68,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 160
+      "count": 162
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -111,20 +111,20 @@
       "count": 11
     },
     {
+      "id": "y8-new",
+      "count": 8
+    },
+    {
       "id": "steam-top-wishlist",
       "count": 6
     },
     {
-      "id": "y8-new",
-      "count": 6
+      "id": "lagged-new",
+      "count": 4
     },
     {
       "id": "poki-new",
       "count": 4
-    },
-    {
-      "id": "lagged-new",
-      "count": 3
     },
     {
       "id": "crazygames-new",
@@ -778,6 +778,25 @@
       ]
     },
     {
+      "name": "PurrHook",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
       "name": "Undersong",
       "channel": "online",
       "fastClass": "pending",
@@ -1106,25 +1125,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Kitty Timber Gunner",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
