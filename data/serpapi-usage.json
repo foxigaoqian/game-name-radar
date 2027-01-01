@@ -1,9 +1,9 @@
 {
-  "month": "2026-12",
+  "month": "2027-01",
   "monthUsed": 245,
-  "day": "2026-12-31",
-  "dayUsed": 0,
+  "day": "2027-01-01",
+  "dayUsed": 245,
   "monthlyLimit": 245,
   "dailyLimit": 245,
-  "updatedAt": "2026-12-01T12:36:15.694Z"
+  "updatedAt": "2027-01-01T01:35:21.721Z"
 }
