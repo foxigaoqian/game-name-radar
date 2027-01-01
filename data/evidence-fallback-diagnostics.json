@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2027-01-01T17:22:38.546Z",
+  "generatedAt": "2027-01-01T22:53:24.570Z",
   "totalCandidates": 3000,
-  "pendingSeo": 2178,
+  "pendingSeo": 2176,
   "channelCounts": {
-    "pending": 891,
-    "wiki": 11,
-    "online": 1276
+    "pending": 892,
+    "wiki": 6,
+    "online": 1278
   },
   "fastClassCounts": {
-    "pending:pending": 891,
-    "wiki:pending": 11,
-    "online:pending": 1276
+    "pending:pending": 892,
+    "wiki:pending": 6,
+    "online:pending": 1278
   },
   "strategicCounts": {
-    "pending:0": 889,
+    "pending:0": 890,
     "wiki:0": 5,
     "online:3": 8,
-    "online:2": 623,
-    "online:1": 645,
-    "wiki:1": 6,
+    "online:2": 624,
+    "online:1": 646,
+    "wiki:1": 1,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1230
+      "count": 1232
     },
     {
       "id": "itch-newest-web",
-      "count": 1211
+      "count": 1213
     },
     {
       "id": "itch-new-feed",
-      "count": 1159
+      "count": 1161
     },
     {
       "id": "trends-rising-7d",
-      "count": 786
+      "count": 787
     },
     {
       "id": "itch-new-popular-web",
-      "count": 611
+      "count": 612
     },
     {
       "id": "itch-popular",
-      "count": 611
+      "count": 612
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 367
+      "count": 368
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 16
+      "count": 11
     },
     {
       "id": "steam-top-wishlist",
@@ -418,6 +418,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "自動車教習所3D",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 23,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -1112,25 +1131,6 @@
       "sourceIds": [
         "itch-featured-feed",
         "itch-featured",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "brainfrog",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
       ]
