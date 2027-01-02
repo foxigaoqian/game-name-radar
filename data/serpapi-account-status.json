@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T22:53:28.163Z",
+  "checkedAt": "2027-01-02T03:28:19.275Z",
   "accountApiConsumesSearchCredits": false,
   "configuredKeys": 4,
   "workingKeys": 4,
@@ -69,7 +69,7 @@
       "planSearchesLeft": 6,
       "totalSearchesLeft": 6,
       "rateLimitPerHour": 250,
-      "checkedAt": "2027-01-01T22:53:27.944Z",
+      "checkedAt": "2027-01-02T03:28:19.231Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -89,7 +89,7 @@
       "planSearchesLeft": 34,
       "totalSearchesLeft": 34,
       "rateLimitPerHour": 250,
-      "checkedAt": "2027-01-01T22:53:28.016Z",
+      "checkedAt": "2027-01-02T03:28:19.246Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -109,7 +109,7 @@
       "planSearchesLeft": 250,
       "totalSearchesLeft": 250,
       "rateLimitPerHour": 250,
-      "checkedAt": "2027-01-01T22:53:28.081Z",
+      "checkedAt": "2027-01-02T03:28:19.261Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },
@@ -129,7 +129,7 @@
       "planSearchesLeft": 250,
       "totalSearchesLeft": 250,
       "rateLimitPerHour": 250,
-      "checkedAt": "2027-01-01T22:53:28.163Z",
+      "checkedAt": "2027-01-02T03:28:19.275Z",
       "sharedAccount": false,
       "sharedWithSlots": []
     },

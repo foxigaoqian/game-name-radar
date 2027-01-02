@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2027-01-01T22:53:24.570Z",
+  "generatedAt": "2027-01-02T03:28:15.812Z",
   "totalCandidates": 3000,
   "pendingSeo": 2176,
   "channelCounts": {
-    "pending": 892,
-    "wiki": 6,
-    "online": 1278
+    "online": 1275,
+    "pending": 894,
+    "wiki": 7
   },
   "fastClassCounts": {
-    "pending:pending": 892,
-    "wiki:pending": 6,
-    "online:pending": 1278
+    "online:pending": 1275,
+    "pending:pending": 894,
+    "wiki:pending": 7
   },
   "strategicCounts": {
-    "pending:0": 890,
+    "online:1": 643,
+    "pending:0": 892,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 624,
-    "online:1": 646,
-    "wiki:1": 1,
+    "wiki:1": 2,
     "pending:1": 2
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1232
+      "count": 1228
     },
     {
       "id": "itch-newest-web",
-      "count": 1213
+      "count": 1209
     },
     {
       "id": "itch-new-feed",
-      "count": 1161
+      "count": 1157
     },
     {
       "id": "trends-rising-7d",
-      "count": 787
+      "count": 789
     },
     {
       "id": "itch-new-popular-web",
-      "count": 612
+      "count": 613
     },
     {
       "id": "itch-popular",
-      "count": 612
+      "count": 613
     },
     {
       "id": "trends-rising-30d",
-      "count": 584
+      "count": 589
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 368
+      "count": 369
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 311
+      "count": 316
     },
     {
       "id": "trends-rising-7d-indie-game",
       "count": 285
     },
     {
-      "id": "trends-rising-30d-indie-game",
+      "id": "trends-rising-7d-itch-io",
       "count": 165
     },
     {
-      "id": "trends-rising-7d-itch-io",
-      "count": 164
+      "id": "trends-rising-30d-indie-game",
+      "count": 165
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -108,7 +108,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 11
+      "count": 12
     },
     {
       "id": "steam-top-wishlist",
@@ -398,6 +398,27 @@
         "steam-popular-new",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "The Last Train",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 7,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d"
       ]
     },
     {
@@ -1113,24 +1134,6 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Sleigh the Spire 🎄🎁",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-featured-feed",
-        "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
       ]
