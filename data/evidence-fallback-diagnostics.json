@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2027-01-02T03:28:15.812Z",
+  "generatedAt": "2027-01-02T10:50:58.916Z",
   "totalCandidates": 3000,
   "pendingSeo": 2176,
   "channelCounts": {
-    "online": 1275,
-    "pending": 894,
-    "wiki": 7
+    "pending": 898,
+    "wiki": 7,
+    "online": 1271
   },
   "fastClassCounts": {
-    "online:pending": 1275,
-    "pending:pending": 894,
-    "wiki:pending": 7
+    "pending:pending": 898,
+    "wiki:pending": 7,
+    "online:pending": 1271
   },
   "strategicCounts": {
-    "online:1": 643,
-    "pending:0": 892,
+    "pending:0": 895,
     "wiki:0": 5,
     "online:3": 8,
     "online:2": 624,
+    "online:1": 639,
     "wiki:1": 2,
-    "pending:1": 2
+    "pending:1": 3
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 1228
+      "count": 1225
     },
     {
       "id": "itch-newest-web",
-      "count": 1209
+      "count": 1206
     },
     {
       "id": "itch-new-feed",
-      "count": 1157
+      "count": 1154
     },
     {
       "id": "trends-rising-7d",
-      "count": 789
+      "count": 791
     },
     {
       "id": "itch-new-popular-web",
-      "count": 613
+      "count": 612
     },
     {
       "id": "itch-popular",
-      "count": 613
+      "count": 612
     },
     {
       "id": "trends-rising-30d",
@@ -52,7 +52,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 369
+      "count": 370
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -60,15 +60,15 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 285
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 165
+      "count": 287
     },
     {
       "id": "trends-rising-30d-indie-game",
       "count": 165
+    },
+    {
+      "id": "trends-rising-7d-itch-io",
+      "count": 164
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -100,11 +100,11 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 24
+      "count": 25
     },
     {
       "id": "itch-featured",
-      "count": 24
+      "count": 25
     },
     {
       "id": "steam-popular-new",
@@ -401,27 +401,6 @@
       ]
     },
     {
-      "name": "The Last Train",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 2,
-      "sourceCount": 7,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d"
-      ]
-    },
-    {
       "name": "Internet Cafe 98",
       "channel": "online",
       "fastClass": "pending",
@@ -439,6 +418,25 @@
         "itch-new",
         "itch-newest-web",
         "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Titan Crest",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {

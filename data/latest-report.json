@@ -1,23 +1,23 @@
 {
-  "scannedAt": "2027-01-02T03:27:46.608Z",
+  "scannedAt": "2027-01-02T10:50:29.440Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 256,
+  "totalAdded": 259,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 33
+      "added": 34
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 5
+      "added": 6
     },
     {
       "ok": true,
@@ -45,7 +45,7 @@
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 50
+      "added": 25
     },
     {
       "ok": true,
@@ -59,28 +59,28 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 4
+      "added": 9
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 0
+      "added": 30
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 3
+      "added": 0
     },
     {
       "ok": true,
@@ -106,80 +106,80 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 15,
-      "added": 7
+      "total": 11,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-itch-io",
       "sourceName": "Trends上涨 30天 · itch io",
-      "total": 17,
-      "added": 3
+      "total": 16,
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 8,
+      "total": 9,
       "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
-      "total": 14,
+      "total": 15,
       "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 16,
+      "total": 14,
       "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 17,
-      "added": 10
+      "total": 11,
+      "added": 3
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
   "fastModelVersion": 3,
-  "fastPassedCount": 403,
-  "fastWatchCount": 220,
-  "fastRejectedCount": 201,
+  "fastPassedCount": 404,
+  "fastWatchCount": 218,
+  "fastRejectedCount": 202,
   "youtubeEnabled": true,
   "youtubeConfigured": true,
   "youtubeVerified": 0,
   "youtubeErrors": 10,
   "trendsVerified": 2,
-  "trendErrors": 0,
+  "trendErrors": 1,
   "trendBatchRan": true,
   "trendQueueSize": 0,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
   "seoPassedCount": 700,
-  "trendEligibleCount": 326,
+  "trendEligibleCount": 327,
   "trendPendingCount": 324,
-  "trendValidatedCount": 462,
+  "trendValidatedCount": 460,
   "risingCount": 7,
   "globalRisingCount": 0,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
     "page": 0,
-    "watch": 554,
-    "reject": 1,
-    "pending": 2445,
+    "watch": 553,
+    "reject": 0,
+    "pending": 2447,
     "error": 0
   },
   "trendProvider": "serpapi",
   "trendProviderCounts": {
-    "serpapi": 462
+    "serpapi": 460
   },
   "serpApiConfigured": true,
   "serpApiUsage": {
@@ -194,7 +194,7 @@
   },
   "apifyConfigured": true,
   "apifyAccountStatus": {
-    "checkedAt": "2027-01-02T03:27:45.622Z",
+    "checkedAt": "2027-01-02T10:50:28.171Z",
     "configured": true,
     "ok": false,
     "provider": "apify",
@@ -212,7 +212,7 @@
   },
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
-    "evidence-fallback": 478,
+    "evidence-fallback": 476,
     "serper+autocomplete": 247,
     "duckduckgo+autocomplete": 102
   },
@@ -243,16 +243,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1747,
-    "wiki": 261,
-    "pending": 992
+    "online": 1744,
+    "wiki": 260,
+    "pending": 996
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 1,
     "watch": 6,
-    "weak": 254
+    "weak": 253
   },
   "serperVerification": {
     "rushMode": true,
@@ -275,32 +275,29 @@
     "errors": 0,
     "quotaStopped": true,
     "verifiedNames": [],
-    "ranAt": "2027-01-02T03:28:15.495Z"
+    "ranAt": "2027-01-02T10:50:58.532Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
     "pendingCount": 2176,
-    "eligibleCount": 2,
-    "queueSize": 2,
-    "verified": 2,
+    "eligibleCount": 0,
+    "queueSize": 0,
+    "verified": 0,
     "channelVerified": {
-      "online": 2,
+      "online": 0,
       "wiki": 0,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 2,
+      "pass": 0,
       "watch": 0,
       "weak": 0,
       "reject": 0,
       "pending": 0
     },
-    "verifiedNames": [
-      "Slice That Fish!",
-      "The Last Train"
-    ],
-    "ranAt": "2027-01-02T03:28:16.327Z"
+    "verifiedNames": [],
+    "ranAt": "2027-01-02T10:50:59.439Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -324,16 +321,16 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2027-01-02T03:28:19.095Z"
+    "ranAt": "2027-01-02T10:51:01.825Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2027-01-02T03:28:19.275Z",
+    "checkedAt": "2027-01-02T10:51:02.135Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 4,
     "workingKeys": 4,
     "uniqueAccountCount": 4,
     "duplicateKeyGroups": [],
-    "totalIndependentSearchesLeft": 540,
+    "totalIndependentSearchesLeft": 538,
     "accounts": [
       {
         "accountFingerprint": "5dfaa092f348",
@@ -353,8 +350,8 @@
         ],
         "planName": "Free Plan",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 216,
-        "totalSearchesLeft": 34,
+        "thisMonthUsage": 218,
+        "totalSearchesLeft": 32,
         "renewalDate": "2027-01-29"
       },
       {
@@ -397,7 +394,7 @@
         "planSearchesLeft": 6,
         "totalSearchesLeft": 6,
         "rateLimitPerHour": 250,
-        "checkedAt": "2027-01-02T03:28:19.231Z",
+        "checkedAt": "2027-01-02T10:51:02.005Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -413,11 +410,11 @@
         "planMonthlyPrice": 0,
         "renewalDate": "2027-01-29",
         "searchesPerMonth": 250,
-        "thisMonthUsage": 216,
-        "planSearchesLeft": 34,
-        "totalSearchesLeft": 34,
+        "thisMonthUsage": 218,
+        "planSearchesLeft": 32,
+        "totalSearchesLeft": 32,
         "rateLimitPerHour": 250,
-        "checkedAt": "2027-01-02T03:28:19.246Z",
+        "checkedAt": "2027-01-02T10:51:02.052Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -437,7 +434,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2027-01-02T03:28:19.261Z",
+        "checkedAt": "2027-01-02T10:51:02.095Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -457,7 +454,7 @@
         "planSearchesLeft": 250,
         "totalSearchesLeft": 250,
         "rateLimitPerHour": 250,
-        "checkedAt": "2027-01-02T03:28:19.275Z",
+        "checkedAt": "2027-01-02T10:51:02.134Z",
         "sharedAccount": false,
         "sharedWithSlots": []
       },
@@ -472,12 +469,12 @@
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 381,
+      "validated": 380,
       "rising": 3,
       "recommended": 0
     },
     "wiki": {
-      "validated": 80,
+      "validated": 79,
       "rising": 3,
       "recommended": 0
     },
@@ -490,10 +487,10 @@
   "serpApiQuotaFill": {
     "enabled": true,
     "configuredSlots": 4,
-    "remainingAtStart": 518,
-    "queueSize": 2,
+    "remainingAtStart": 516,
+    "queueSize": 3,
     "verified": 2,
-    "errors": 0,
+    "errors": 1,
     "quotaStopped": false,
     "tierCounts": {
       "strong": 2,
@@ -515,8 +512,8 @@
       "wiki": 0
     },
     "verifiedNames": [
-      "Slice That Fish!",
-      "The Last Train"
+      "the last elevator",
+      "Starforge"
     ],
     "caps": {
       "online": 999,
@@ -548,7 +545,7 @@
           "wiki": 0,
           "pending": 0
         },
-        "errors": 0,
+        "errors": 1,
         "quotaStopped": false
       },
       "3": {
@@ -578,16 +575,16 @@
         "quotaStopped": false
       }
     },
-    "ranAt": "2027-01-02T03:28:26.971Z"
+    "ranAt": "2027-01-02T10:51:12.966Z"
   },
   "serpApiConfiguredSlots": 4,
   "serpApiPoolUsage": {
     "enabled": true,
     "configuredSlots": 4,
     "month": "2027-01",
-    "monthUsed": 464,
+    "monthUsed": 467,
     "day": "2027-01-02",
-    "dayUsed": 2,
+    "dayUsed": 5,
     "monthlyLimit": 980,
     "dailyLimit": 980,
     "accounts": {
@@ -601,11 +598,11 @@
       },
       "2": {
         "envName": "SERPAPI_API_KEY_2",
-        "monthUsed": 219,
-        "dayUsed": 2,
+        "monthUsed": 222,
+        "dayUsed": 5,
         "monthlyLimit": 245,
         "dailyLimit": 245,
-        "updatedAt": "2027-01-02T03:28:22.154Z"
+        "updatedAt": "2027-01-02T10:51:09.032Z"
       },
       "3": {
         "envName": "SERPAPI_API_KEY_3",
@@ -624,7 +621,7 @@
         "updatedAt": "2026-12-12T02:52:17.822Z"
       }
     },
-    "updatedAt": "2027-01-02T03:28:27.016Z"
+    "updatedAt": "2027-01-02T10:51:13.017Z"
   },
   "searchApiConfigured": true,
   "searchApiTrendsUsage": {
@@ -667,6 +664,6 @@
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2027-01-02T03:28:27.611Z"
+    "ranAt": "2027-01-02T10:51:13.649Z"
   }
 }
